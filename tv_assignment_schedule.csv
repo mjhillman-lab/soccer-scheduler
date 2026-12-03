@@ -1,44 +1,21 @@
 day_group,match_time_str,tv_assignment,lookin_window,home_team,away_team,home_elo,away_elo,channels,sort_value,league
-TODAY,2026-12-01 12:00 PM EST,Other Screen,,Holstein Kiel,FC Cologne,1588,1662,Check listings,1551.0,German Cup
-TODAY,2026-12-01 12:00 PM EST,Other Screen,,VfB Stuttgart,Dynamo Dresden,1812,1562,Check listings,1437.0,German Cup
-TODAY,2026-12-01 01:00 PM EST,TV 1,,Antequera CF,Levante,1520,1711,ESPN+,1424.5,Spanish Copa del Rey
-TODAY,2026-12-01 01:00 PM EST,TV 2,,Reus FC Reddis,Racing Santander,0,1695,ESPN+,952.5,Spanish Copa del Rey
-TODAY,2026-12-01 01:30 PM EST,Other Screen,,Huesca,Girona,1557,1724,Check listings,1473.5,Spanish Copa del Rey
-TODAY,2026-12-01 02:00 PM EST,Other Screen,,Albacete,Las Palmas,1613,1677,Check listings,1581.0,Spanish Copa del Rey
-TODAY,2026-12-01 02:00 PM EST,Other Screen,,Ponferradina,FC Andorra,1569,1593,Check listings,1557.0,Spanish Copa del Rey
-TODAY,2026-12-01 02:45 PM EST,Other Screen,,Borussia Mönchengladbach,SV Darmstadt 98,1682,1590,Check listings,1544.0,German Cup
-TODAY,2026-12-01 02:45 PM EST,Other Screen,,Bayern Munich,Hertha Berlin,2040,1651,Check listings,1456.5,German Cup
-TODAY,2026-12-01 03:00 PM EST,TV 1,,Coventry City,Ipswich Town,1686,1700,"USA Net, Universo",1679.0,English Premier League
-TODAY,2026-12-01 03:00 PM EST,TV 2,,Internazionale,Genoa,1944,1666,Paramount+,1527.0,Coppa Italia
-TODAY,2026-12-01 03:00 PM EST,TV 3,,CD Extremadura,Real Betis,1604,1826,ESPN+,1493.0,Spanish Copa del Rey
-TODAY,2026-12-01 03:00 PM EST,Other Screen,,CE Europa,Rayo Vallecano,1545,1745,ESPN+,1445.0,Spanish Copa del Rey
-TODAY,2026-12-01 03:00 PM EST,Other Screen,,FC Cartagena,Elche,1514,1694,ESPN+,1424.0,Spanish Copa del Rey
-TODAY,2026-12-01 03:00 PM EST,Other Screen,,Numancia,Athletic Club,1527,1767,ESPN+,1407.0,Spanish Copa del Rey
-TODAY,2026-12-01 03:00 PM EST,Other Screen,,Gimnástica Torrelavega,Alavés,0,1714,ESPN+,943.0,Spanish Copa del Rey
-TOMORROW,2026-12-02 12:00 PM EST,Other Screen,,Bayer Leverkusen,RB Leipzig,1888,1822,Check listings,1789.0,German Cup
-TOMORROW,2026-12-02 12:00 PM EST,Other Screen,,Kaiserslautern,SC Freiburg,1605,1785,Check listings,1515.0,German Cup
-TOMORROW,2026-12-02 12:30 PM EST,Other Screen,,Ceuta,Cádiz,1560,1554,Check listings,1551.0,Spanish Copa del Rey
-TOMORROW,2026-12-02 01:00 PM EST,TV 1,,Real Sociedad,Real Madrid,1791,1986,"ESPN2, ESPN Deportes, ESPN+",1693.5,Spanish LALIGA
-TOMORROW,2026-12-02 01:00 PM EST,Other Screen,,Sant Andreu,Eibar,1530,1681,Check listings,1454.5,Spanish Copa del Rey
-TOMORROW,2026-12-02 01:00 PM EST,TV 2,,Portugalete,Deportivo,0,1697,ESPN+,951.5,Spanish Copa del Rey
-TOMORROW,2026-12-02 02:00 PM EST,Other Screen,,Almería,Granada,1682,1622,Check listings,1592.0,Spanish Copa del Rey
-TOMORROW,2026-12-02 02:00 PM EST,Other Screen,,Eldense,Tenerife,1591,1632,Check listings,1570.5,Spanish Copa del Rey
-TOMORROW,2026-12-02 02:00 PM EST,Other Screen,,CD Sabadell,Sporting Gijón,1578,1621,Check listings,1556.5,Spanish Copa del Rey
-TOMORROW,2026-12-02 02:00 PM EST,Other Screen,,Mirandés,Leganés,1575,1615,Check listings,1555.0,Spanish Copa del Rey
-TOMORROW,2026-12-02 02:00 PM EST,Other Screen,,Zamora CF,Real Valladolid,1549,1544,Check listings,1541.5,Spanish Copa del Rey
-TOMORROW,2026-12-02 02:00 PM EST,Other Screen,,Cultural Leonesa,Castellón,1530,1680,Check listings,1455.0,Spanish Copa del Rey
-TOMORROW,2026-12-02 02:30 PM EST,TV 2 (Look-in),02:55 PM-03:30 PM (~35m),Chelsea,Crystal Palace,1896,1818,Peacock,1779.0,English Premier League
-TOMORROW,2026-12-02 02:30 PM EST,TV 3 (Look-in),02:30 PM-03:15 PM (~45m),Manchester City,Leeds United,2027,1814,Peacock,1707.5,English Premier League
-TOMORROW,2026-12-02 02:30 PM EST,Other Screen,,Liverpool,Sunderland,1940,1731,"USA Net, Universo",1626.5,English Premier League
-TOMORROW,2026-12-02 02:30 PM EST,Other Screen,,Hull City,Nottingham Forest,1636,1795,Peacock,1556.5,English Premier League
-TOMORROW,2026-12-02 02:45 PM EST,Other Screen,,Eintracht Frankfurt,Borussia Dortmund,1736,1888,Check listings,1660.0,German Cup
-TOMORROW,2026-12-02 02:45 PM EST,Other Screen,,VfL Bochum,FC Augsburg,1607,1725,Check listings,1548.0,German Cup
-TOMORROW,2026-12-02 03:00 PM EST,Other Screen,,Como,Cremonese,1815,1610,Paramount+,1507.5,Coppa Italia
-TOMORROW,2026-12-02 03:00 PM EST,Other Screen,,Sestao,Villarreal,1492,1799,ESPN+,1338.5,Spanish Copa del Rey
-TOMORROW,2026-12-02 03:00 PM EST,Other Screen,,Rayo Majadahonda,Mallorca,1391,1720,Check listings,1226.5,Spanish Copa del Rey
-TOMORROW,2026-12-02 03:00 PM EST,Other Screen,,Arosa,Celta Vigo,0,1755,ESPN+,922.5,Spanish Copa del Rey
-TOMORROW,2026-12-02 03:15 PM EST,TV 1,,Newcastle United,Manchester United,1861,1862,Peacock,1860.5,English Premier League
-TOMORROW,2026-12-02 03:15 PM EST,TV 3,,AFC Bournemouth,Brighton & Hove Albion,1865,1899,Peacock,1848.0,English Premier League
-TOMORROW,2026-12-02 03:15 PM EST,Other Screen,,Aston Villa,Everton,1906,1816,Peacock,1771.0,English Premier League
-TOMORROW,2026-12-02 03:15 PM EST,Other Screen,,Brentford,Arsenal,1859,2049,Peacock,1764.0,English Premier League
-TOMORROW,2026-12-02 03:30 PM EST,TV 2,,Barcelona,Atlético Madrid,2031,1916,"ESPN2, ESPN Deportes, ESPN+",1858.5,Spanish LALIGA
+TODAY,2026-12-03 01:00 PM EST,TV 1,,Real Ávila,Getafe,1406,1699,ESPN+,1259.5,Spanish Copa del Rey
+TODAY,2026-12-03 01:00 PM EST,TV 2,,Atlético Paso,Sevilla,0,1725,ESPN+,937.5,Spanish Copa del Rey
+TODAY,2026-12-03 03:00 PM EST,TV 1,,Tottenham Hotspur,Fulham,1803,1801,"USA Net, Universo",1800.0,English Premier League
+TODAY,2026-12-03 03:00 PM EST,TV 2,,Juventus,Sassuolo,1828,1703,Paramount+,1640.5,Coppa Italia
+TODAY,2026-12-03 03:00 PM EST,TV 3,,Real Jaen CF,Valencia,1573,1742,ESPN+,1488.5,Spanish Copa del Rey
+TODAY,2026-12-03 03:00 PM EST,Other Screen,,Real Zaragoza,Burgos,1540,1655,ESPN+,1482.5,Spanish Copa del Rey
+TODAY,2026-12-03 03:00 PM EST,Other Screen,,Amorebieta,Osasuna,1507,1719,ESPN+,1401.0,Spanish Copa del Rey
+TODAY,2026-12-03 03:00 PM EST,Other Screen,,Coria,Málaga,1468,1677,ESPN+,1363.5,Spanish Copa del Rey
+TOMORROW,2026-12-04 12:00 PM EST,Other Screen,,Galatasaray,Caykur Rizespor,1807,1566,beIN SPORTS,1445.5,Turkish Super Lig
+TOMORROW,2026-12-04 12:30 PM EST,Other Screen,,Arminia Bielefeld,Dynamo Dresden,1571,1562,Check listings,1557.5,German 2. Bundesliga
+TOMORROW,2026-12-04 12:30 PM EST,Other Screen,,Energie Cottbus,VfL Osnabruck,1549,1554,Check listings,1546.5,German 2. Bundesliga
+TOMORROW,2026-12-04 02:00 PM EST,TV 1 (Look-in),02:00 PM-02:30 PM (~30m),Telstar,FC Groningen,1450,1520,ESPN+,1415.0,Dutch Eredivisie
+TOMORROW,2026-12-04 02:30 PM EST,TV 1 (Look-in),02:30 PM-03:00 PM (~30m),Bayern Munich,SC Paderborn 07,2040,1655,Fandango,1462.5,German Bundesliga
+TOMORROW,2026-12-04 02:30 PM EST,TV 3 (Look-in),02:30 PM-03:00 PM (~30m),Wimborne Town,Bradford City,0,1509,ESPN+,1045.5,English FA Cup
+TOMORROW,2026-12-04 02:45 PM EST,TV 2,,Bologna,AS Roma,1752,1857,Paramount+,1699.5,Italian Serie A
+TOMORROW,2026-12-04 02:45 PM EST,Other Screen,,Toulouse,Paris Saint-Germain,1684,1978,beIn Sports,1537.0,French Ligue 1
+TOMORROW,2026-12-04 02:45 PM EST,Other Screen,,Wycombe Wanderers,Milton Keynes Dons,1503,0,Check listings,1048.5,English FA Cup
+TOMORROW,2026-12-04 03:00 PM EST,TV 1,,Alavés,Espanyol,1714,1712,"ESPN Deportes, ESPN+",1711.0,Spanish LALIGA
+TOMORROW,2026-12-04 03:00 PM EST,TV 3,,Sheffield United,West Ham United,1623,1782,Paramount+,1543.5,English League Championship
+TOMORROW,2026-12-04 03:15 PM EST,Other Screen,,Sporting CP,Maritimo,1870,1488,DAZN,1297.0,Portuguese Primeira Liga
