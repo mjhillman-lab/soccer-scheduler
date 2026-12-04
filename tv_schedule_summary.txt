@@ -3,23 +3,7 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TODAY'S MATCHES (Thursday, December 03)
-####################################################################################################################
-
---- 2026-12-03 01:00 PM EST ---
-  [TV 1                    ] [Copa del Rey] Real Ávila vs Getafe                    (1406 vs 1699) Score: 1259.5 [ESPN+]
-  [TV 2                    ] [Copa del Rey] Atlético Paso vs Sevilla                   (Unrated vs 1725) Score: 937.5  [ESPN+]
-
---- 2026-12-03 03:00 PM EST ---
-  [TV 1                    ] [EPL]          Tottenham Hotspur vs Fulham                    (1803 vs 1801) Score: 1800.0 [USA Net, Universo]
-  [TV 2                    ] [Coppa Italia] Juventus vs Sassuolo                  (1828 vs 1703) Score: 1640.5 [Paramount+]
-  [TV 3                    ] [Copa del Rey] Real Jaen CF vs Valencia                  (1573 vs 1742) Score: 1488.5 [ESPN+]
-  [Other Screen            ] [Copa del Rey] Real Zaragoza vs Burgos                    (1540 vs 1655) Score: 1482.5 [ESPN+]
-  [Other Screen            ] [Copa del Rey] Amorebieta vs Osasuna                   (1507 vs 1719) Score: 1401.0 [ESPN+]
-  [Other Screen            ] [Copa del Rey] Coria vs Málaga                    (1468 vs 1677) Score: 1363.5 [ESPN+]
-
-####################################################################################################################
-###  TOMORROW'S MATCHES (Friday, December 04)
+###  TODAY'S MATCHES (Friday, December 04)
 ####################################################################################################################
 
 --- 2026-12-04 12:00 PM EST ---
@@ -47,3 +31,115 @@
 
 --- 2026-12-04 03:15 PM EST ---
   [Other Screen            ] [Liga Portugal] Sporting CP vs Maritimo                  (1870 vs 1488) Score: 1297.0 [DAZN]
+
+####################################################################################################################
+###  TOMORROW'S MATCHES (Saturday, December 05)
+####################################################################################################################
+
+--- 2026-12-05 05:30 AM EST ---
+  [Other Screen            ] [Süper Lig]    Konyaspor vs Gaziantep FK              (1533 vs 1545) Score: 1527.0 [beIN SPORTS]
+
+--- 2026-12-05 07:00 AM EST ---
+  [Other Screen            ] [2. Bundesliga] 1. FC Nürnberg vs VfL Bochum                (1612 vs 1607) Score: 1604.5 [Check listings]
+  [Other Screen            ] [2. Bundesliga] Karlsruher SC vs Holstein Kiel             (1572 vs 1588) Score: 1564.0 [Check listings]
+  [Other Screen            ] [2. Bundesliga] Kaiserslautern vs SpVgg Greuther Fürth      (1605 vs 1527) Score: 1488.0 [Check listings]
+
+--- 2026-12-05 07:30 AM EST ---
+  [TV 1                    ] [EPL]          Chelsea vs Liverpool                 (1896 vs 1940) Score: 1874.0 [Peacock]
+  [TV 2                    ] [Championship] Bristol City vs Swansea City              (1584 vs 1608) Score: 1572.0 [Paramount+]
+  [TV 3                    ] [Championship] Middlesbrough vs Derby County              (1651 vs 1567) Score: 1525.0 [Paramount+]
+  [Other Screen            ] [Championship] Bolton Wanderers vs Blackburn Rovers          (1529 vs 1576) Score: 1505.5 [Paramount+]
+  [Other Screen            ] [Championship] Watford vs Millwall                  (1531 vs 1637) Score: 1478.0 [Check listings]
+
+--- 2026-12-05 08:00 AM EST ---
+  [TV 1 (Look-in) [09:25 AM-09:55 AM (~30m)]] [LaLiga]       Racing Santander vs Deportivo                 (1695 vs 1697) Score: 1694.0 [ESPN Deportes, ESPN+]
+  [Other Screen            ] [LALIGA 2]     Real Sociedad II vs Leganés                   (1587 vs 1615) Score: 1573.0 [Check listings]
+  [Other Screen            ] [Süper Lig]    Amed SFK vs Alanyaspor                (1692 vs 1569) Score: 1507.5 [beIN SPORTS]
+
+--- 2026-12-05 09:00 AM EST ---
+  [Other Screen            ] [Serie A]      Monza vs Como                      (1636 vs 1815) Score: 1546.5 [Paramount+]
+
+--- 2026-12-05 09:30 AM EST ---
+  [TV 2                    ] [Bundesliga]   RB Leipzig vs Mainz                     (1822 vs 1744) Score: 1705.0 [Fandango]
+  [TV 3                    ] [Bundesliga]   SC Freiburg vs TSG Hoffenheim            (1785 vs 1728) Score: 1699.5 [Fandango]
+  [Other Screen            ] [Bundesliga]   1. FC Union Berlin vs Hamburg SV                (1680 vs 1666) Score: 1659.0 [Fandango]
+  [Other Screen            ] [Bundesliga]   FC Augsburg vs FC Cologne                (1725 vs 1662) Score: 1630.5 [Fandango]
+  [Other Screen            ] [Bundesliga]   Bayer Leverkusen vs Borussia Mönchengladbach  (1888 vs 1682) Score: 1579.0 [Fandango]
+
+--- 2026-12-05 10:00 AM EST ---
+  [TV 1                    ] [EPL]          Aston Villa vs Crystal Palace            (1906 vs 1818) Score: 1774.0 [Peacock]
+  [TV 2 (Look-in) [11:25 AM-11:55 AM (~30m)]] [Championship] Wolverhampton Wanderers vs Southampton               (1726 vs 1705) Score: 1694.5 [Paramount+]
+  [Other Screen            ] [EPL]          Leeds United vs Ipswich Town              (1814 vs 1700) Score: 1643.0 [Peacock]
+  [Other Screen            ] [Championship] Norwich City vs Wrexham                   (1621 vs 1611) Score: 1606.0 [Paramount+]
+  [Other Screen            ] [EPL]          Manchester United vs Coventry City             (1862 vs 1686) Score: 1598.0 [Peacock]
+  [Other Screen            ] [Championship] Cardiff City vs Lincoln City              (1563 vs 1610) Score: 1539.5 [Check listings]
+  [Other Screen            ] [Championship] Portsmouth vs West Bromwich Albion      (1555 vs 1594) Score: 1535.5 [Check listings]
+  [Other Screen            ] [Championship] Stoke City vs Queens Park Rangers       (1555 vs 1613) Score: 1526.0 [Paramount+]
+  [Other Screen            ] [EPL]          AFC Bournemouth vs Hull City                 (1865 vs 1636) Score: 1521.5 [USA Net, Universo]
+  [Other Screen            ] [Championship] Charlton Athletic vs Birmingham City           (1552 vs 1622) Score: 1517.0 [Paramount+]
+  [Other Screen            ] [FA Cup]       Reading vs Stockport County          (1519 vs 1551) Score: 1503.0 [Check listings]
+  [Other Screen            ] [FA Cup]       Wigan Athletic vs Barnsley                  (1445 vs 1463) Score: 1436.0 [Check listings]
+  [Other Screen            ] [FA Cup]       Exeter City vs Stevenage                 (1425 vs 1481) Score: 1397.0 [Check listings]
+  [Other Screen            ] [FA Cup]       Port Vale vs Leyton Orient             (1411 vs 1461) Score: 1386.0 [Check listings]
+  [Other Screen            ] [FA Cup]       Rotherham United vs Bristol Rovers            (1386 vs 1391) Score: 1383.5 [Check listings]
+  [Other Screen            ] [FA Cup]       Grimsby Town vs Oldham Athletic           (1434 vs 1400) Score: 1383.0 [Check listings]
+  [Other Screen            ] [FA Cup]       Chesterfield vs Cheltenham Town           (1432 vs 1369) Score: 1337.5 [Check listings]
+  [Other Screen            ] [FA Cup]       Colchester United vs Mansfield Town            (1389 vs 1492) Score: 1337.5 [Check listings]
+  [Other Screen            ] [FA Cup]       Rochdale vs Newport County            (1308 vs 1303) Score: 1300.5 [Check listings]
+  [Other Screen            ] [FA Cup]       Shrewsbury Town vs Burton Albion             (1307 vs 1430) Score: 1245.5 [Check listings]
+  [Other Screen            ] [FA Cup]       York City vs Carlisle United           (1496 vs 1314) Score: 1223.0 [Check listings]
+
+--- 2026-12-05 10:15 AM EST ---
+  [TV 3 (Look-in) [11:25 AM-12:10 PM (~45m)]] [LaLiga]       Rayo Vallecano vs Levante                   (1745 vs 1711) Score: 1694.0 [ESPN Deportes, ESPN+]
+  [Other Screen            ] [LALIGA 2]     CD Sabadell vs Eibar                     (1578 vs 1681) Score: 1526.5 [Check listings]
+
+--- 2026-12-05 10:30 AM EST ---
+  [Other Screen            ] [Liga Portugal] C.D. Nacional vs Benfica                   (1642 vs 1863) Score: 1531.5 [DAZN]
+  [Other Screen            ] [Eredivisie]   Willem II vs Feyenoord Rotterdam       (1414 vs 1734) Score: 1254.0 [ESPN+]
+
+--- 2026-12-05 11:00 AM EST ---
+  [Other Screen            ] [Süper Lig]    Istanbul Basaksehir vs Fenerbahce                (1619 vs 1781) Score: 1538.0 [beIN SPORTS]
+
+--- 2026-12-05 11:15 AM EST ---
+  [TV 1 (Look-in) [11:55 AM-12:30 PM (~35m)]] [Ligue 1]      Lille vs AJ Auxerre                (1767 vs 1645) Score: 1584.0 [beIn Sports]
+
+--- 2026-12-05 12:00 PM EST ---
+  [TV 2 (Look-in) [12:00 PM-12:30 PM (~30m)]] [Serie A]      Frosinone vs Internazionale            (1678 vs 1944) Score: 1545.0 [Paramount+]
+
+--- 2026-12-05 12:15 PM EST ---
+  [Other Screen            ] [FA Cup]       Dover Athletic vs Leicester City            (Unrated vs 1582) Score: 1009.0 [ESPN+]
+
+--- 2026-12-05 12:30 PM EST ---
+  [TV 1                    ] [LaLiga]       Villarreal vs Real Sociedad             (1799 vs 1791) Score: 1787.0 [ESPN Deportes, ESPN+]
+  [TV 2                    ] [EPL]          Nottingham Forest vs Brighton & Hove Albion    (1795 vs 1899) Score: 1743.0 [Universo, NBC]
+  [TV 3                    ] [Bundesliga]   Eintracht Frankfurt vs Werder Bremen             (1736 vs 1690) Score: 1667.0 [Fandango]
+  [Other Screen            ] [LALIGA 2]     FC Andorra vs Real Oviedo               (1593 vs 1649) Score: 1565.0 [Check listings]
+
+--- 2026-12-05 12:45 PM EST ---
+  [Other Screen            ] [Eredivisie]   Sparta Rotterdam vs NEC Nijmegen              (1507 vs 1591) Score: 1465.0 [ESPN+]
+
+--- 2026-12-05 01:00 PM EST ---
+  [Other Screen            ] [Liga Portugal] Santa Clara vs FC Porto                  (1568 vs 1827) Score: 1438.5 [DAZN]
+
+--- 2026-12-05 02:00 PM EST ---
+  [TV 1 (Look-in) [02:25 PM-03:00 PM (~35m)]] [Eredivisie]   AZ Alkmaar vs PSV Eindhoven             (1693 vs 1784) Score: 1647.5 [ESPN+]
+
+--- 2026-12-05 02:30 PM EST ---
+  [Other Screen            ] [2. Bundesliga] Hannover 96 vs Hertha Berlin             (1627 vs 1651) Score: 1615.0 [Check listings]
+
+--- 2026-12-05 02:45 PM EST ---
+  [TV 2                    ] [Ligue 1]      Strasbourg vs Lorient                   (1731 vs 1696) Score: 1678.5 [beIN SPORTS]
+  [Other Screen            ] [Ligue 1]      Paris FC vs Le Mans                   (1699 vs 1589) Score: 1534.0 [beIN SPORTS]
+  [Other Screen            ] [Ligue 1]      AS Monaco vs Angers                    (1801 vs 1613) Score: 1519.0 [beIn Sports]
+  [Other Screen            ] [Serie A]      Napoli vs Lecce                     (1826 vs 1619) Score: 1515.5 [Paramount+]
+  [Other Screen            ] [Ligue 1]      Lens vs Le Havre AC               (1805 vs 1610) Score: 1512.5 [beIN SPORTS]
+
+--- 2026-12-05 03:00 PM EST ---
+  [TV 1                    ] [EPL]          Brentford vs Manchester City           (1859 vs 2027) Score: 1775.0 [Peacock]
+  [TV 3                    ] [LaLiga]       Barcelona vs Celta Vigo                (2031 vs 1755) Score: 1617.0 [ESPN Deportes, ESPN+]
+  [Other Screen            ] [LALIGA 2]     Tenerife vs Eldense                   (1632 vs 1591) Score: 1570.5 [ESPN+]
+  [Other Screen            ] [Eredivisie]   Fortuna Sittard vs PEC Zwolle                (1483 vs 1472) Score: 1466.5 [ESPN+]
+  [Other Screen            ] [FA Cup]       Barrow vs Kidderminster Harriers    (1299 vs Unrated) Score: 1150.5 [ESPN+]
+
+--- 2026-12-05 03:30 PM EST ---
+  [Other Screen            ] [Liga Portugal] Braga vs Arouca                    (1720 vs 1563) Score: 1484.5 [DAZN]
