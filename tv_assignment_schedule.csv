@@ -1,50 +1,26 @@
 day_group,match_time_str,tv_assignment,lookin_window,home_team,away_team,home_elo,away_elo,channels,sort_value,league
-TODAY,2026-12-06 05:30 AM EST,Other Screen,,Erzurum BB,Kocaelispor,1572,1576,beIN SPORTS,1570.0,Turkish Super Lig
-TODAY,2026-12-06 06:15 AM EST,TV 2 (Look-in),06:15 AM-07:00 AM (~45m),Heerenveen,SC Cambuur,1542,1406,ESPN+,1338.0,Dutch Eredivisie
-TODAY,2026-12-06 06:30 AM EST,TV 1,,Genoa,Torino,1666,1680,CBSSN,1659.0,Italian Serie A
-TODAY,2026-12-06 07:00 AM EST,TV 2,,Burnley,Preston North End,1647,1524,Paramount+,1462.5,English League Championship
-TODAY,2026-12-06 07:15 AM EST,TV 3 (Look-in),07:15 AM-08:00 AM (~45m),Salisbury FC,Blackpool,0,1490,ESPN+,1055.0,English FA Cup
-TODAY,2026-12-06 07:30 AM EST,Other Screen,,St. Pauli,1. FC Heidenheim 1846,1613,1642,Check listings,1598.5,German 2. Bundesliga
-TODAY,2026-12-06 07:30 AM EST,Other Screen,,VfL Wolfsburg,1. FC Magdeburg,1672,1581,Check listings,1535.5,German 2. Bundesliga
-TODAY,2026-12-06 07:30 AM EST,Other Screen,,SV Darmstadt 98,TSV Eintracht Braunschweig,1590,1516,Check listings,1479.0,German 2. Bundesliga
-TODAY,2026-12-06 08:00 AM EST,TV 3,,Osasuna,Elche,1719,1694,"ESPN Deportes, ESPN+",1681.5,Spanish LALIGA
-TODAY,2026-12-06 08:00 AM EST,Other Screen,,Besiktas,Samsunspor,1693,1599,beIN SPORTS,1552.0,Turkish Super Lig
-TODAY,2026-12-06 08:00 AM EST,Other Screen,,Genclerbirligi,Eyupspor,1565,1531,beIN SPORTS,1514.0,Turkish Super Lig
-TODAY,2026-12-06 08:00 AM EST,Other Screen,,RC Celta Fortuna,Mallorca,1580,1720,Check listings,1510.0,Spanish LALIGA 2
-TODAY,2026-12-06 08:30 AM EST,TV 1 (Look-in),08:30 AM-09:00 AM (~30m),Ajax Amsterdam,FC Utrecht,1689,1581,ESPN+,1527.0,Dutch Eredivisie
-TODAY,2026-12-06 08:30 AM EST,Other Screen,,Go Ahead Eagles,FC Twente,1550,1660,ESPN+,1495.0,Dutch Eredivisie
-TODAY,2026-12-06 09:00 AM EST,TV 1,,Everton,Fulham,1816,1801,Peacock,1793.5,English Premier League
-TODAY,2026-12-06 09:00 AM EST,TV 2,,Lazio,Atalanta,1794,1799,CBSSN,1791.5,Italian Serie A
-TODAY,2026-12-06 09:00 AM EST,Other Screen,,Newcastle United,Sunderland,1861,1731,Peacock,1666.0,English Premier League
-TODAY,2026-12-06 09:00 AM EST,Other Screen,,Troyes,Lyon,1612,1794,beIn Sports,1521.0,French Ligue 1
-TODAY,2026-12-06 09:30 AM EST,Other Screen,,Schalke 04,Borussia Dortmund,1650,1888,"USA Net, Fandango",1531.0,German Bundesliga
-TODAY,2026-12-06 09:30 AM EST,Other Screen,,AFC Fylde,Luton Town,0,1550,ESPN+,1025.0,English FA Cup
-TODAY,2026-12-06 10:15 AM EST,TV 3,,Castellón,Almería,1680,1682,ESPN+,1679.0,Spanish LALIGA 2
-TODAY,2026-12-06 10:15 AM EST,TV 1 (Look-in),10:55 AM-11:30 AM (~35m),Athletic Club,Real Madrid,1767,1986,"ESPN Deportes, ESPN+",1657.5,Spanish LALIGA
-TODAY,2026-12-06 10:15 AM EST,Other Screen,,Crewe Alexandra,Plymouth Argyle,1396,1546,ESPN+,1321.0,English FA Cup
-TODAY,2026-12-06 10:30 AM EST,Other Screen,,Rio Ave,Casa Pia,1500,1483,DAZN,1474.5,Portuguese Primeira Liga
-TODAY,2026-12-06 10:30 AM EST,Other Screen,,Estrela,Gil Vicente,1503,1564,DAZN,1472.5,Portuguese Primeira Liga
-TODAY,2026-12-06 10:45 AM EST,Other Screen,,ADO Den Haag,Excelsior,1437,1503,ESPN+,1404.0,Dutch Eredivisie
-TODAY,2026-12-06 11:00 AM EST,Other Screen,,Trabzonspor,Çorum FK,1647,1582,beIN SPORTS,1549.5,Turkish Super Lig
-TODAY,2026-12-06 11:15 AM EST,TV 2 (Look-in),11:15 AM-12:30 PM (~75m),Stade Rennais,Brest,1758,1678,beIN SPORTS,1638.0,French Ligue 1
-TODAY,2026-12-06 11:30 AM EST,TV 1,,Tottenham Hotspur,Arsenal,1803,2049,"NBC, Tele",1680.0,English Premier League
-TODAY,2026-12-06 11:30 AM EST,Other Screen,,SV Elversberg,VfB Stuttgart,1675,1812,Fandango,1606.5,German Bundesliga
-TODAY,2026-12-06 12:00 PM EST,TV 1 (Look-in),01:25 PM-01:55 PM (~30m),Juventus,Udinese,1828,1704,Paramount+,1642.0,Italian Serie A
-TODAY,2026-12-06 12:30 PM EST,TV 2,,Getafe,Valencia,1699,1742,"ESPN Deportes, ESPN+",1677.5,Spanish LALIGA
-TODAY,2026-12-06 12:30 PM EST,TV 3,,Sporting Gijón,Granada,1621,1622,ESPN+,1620.5,Spanish LALIGA 2
-TODAY,2026-12-06 12:30 PM EST,Other Screen,,Ceuta,Albacete,1560,1613,Check listings,1533.5,Spanish LALIGA 2
-TODAY,2026-12-06 12:30 PM EST,TV 1 (Look-in),01:55 PM-02:25 PM (~30m),Plymouth Parkway,Barnet,1546,1472,ESPN+,1435.0,English FA Cup
-TODAY,2026-12-06 01:00 PM EST,Other Screen,,Estoril,Vitória de Guimaraes,1521,1569,DAZN,1497.0,Portuguese Primeira Liga
-TODAY,2026-12-06 02:45 PM EST,TV 2,,Marseille,Nice,1758,1660,beIn Sports,1611.0,French Ligue 1
-TODAY,2026-12-06 02:45 PM EST,TV 3,,AC Milan,Parma,1827,1642,Paramount+,1549.5,Italian Serie A
-TODAY,2026-12-06 03:00 PM EST,TV 1,,Atlético Madrid,Real Betis,1916,1826,"ESPN Deportes, ESPN+",1781.0,Spanish LALIGA
-TODAY,2026-12-06 03:00 PM EST,Other Screen,,Girona,Real Valladolid,1724,1544,ESPN+,1454.0,Spanish LALIGA 2
-TODAY,2026-12-06 03:30 PM EST,Other Screen,,FC Famalicao,Académico de Viseu,1602,1494,DAZN,1440.0,Portuguese Primeira Liga
-TOMORROW,2026-12-07 10:15 AM EST,TV 1,,Burgos,Cádiz,1655,1554,ESPN+,1503.5,Spanish LALIGA 2
-TOMORROW,2026-12-07 12:00 PM EST,Other Screen,,Kasimpasa,Goztepe,1567,1600,beIN SPORTS,1550.5,Turkish Super Lig
-TOMORROW,2026-12-07 12:30 PM EST,TV 1,,Venezia,Sassuolo,1651,1703,Paramount+,1625.0,Italian Serie A
-TOMORROW,2026-12-07 12:30 PM EST,Other Screen,,Córdoba,Las Palmas,1594,1677,Check listings,1552.5,Spanish LALIGA 2
-TOMORROW,2026-12-07 02:30 PM EST,TV 3,,Guiseley,Notts County,0,1461,ESPN+,1069.5,English FA Cup
-TOMORROW,2026-12-07 02:45 PM EST,TV 2,,Fiorentina,Cagliari,1715,1671,Paramount+,1649.0,Italian Serie A
-TOMORROW,2026-12-07 03:00 PM EST,TV 1,,Sevilla,Málaga,1725,1677,"ESPN Deportes, ESPN+",1653.0,Spanish LALIGA
-TOMORROW,2026-12-07 03:15 PM EST,Other Screen,,Alverca,Moreirense,1531,1544,DAZN,1524.5,Portuguese Primeira Liga
+TODAY,2026-12-07 10:15 AM EST,TV 1,,Burgos,Cádiz,1655,1554,ESPN+,1503.5,Spanish LALIGA 2
+TODAY,2026-12-07 12:00 PM EST,Other Screen,,Kasimpasa,Goztepe,1567,1600,beIN SPORTS,1550.5,Turkish Super Lig
+TODAY,2026-12-07 12:30 PM EST,TV 1,,Venezia,Sassuolo,1651,1703,Paramount+,1625.0,Italian Serie A
+TODAY,2026-12-07 12:30 PM EST,Other Screen,,Córdoba,Las Palmas,1594,1677,Check listings,1552.5,Spanish LALIGA 2
+TODAY,2026-12-07 02:30 PM EST,TV 3,,Guiseley,Notts County,0,1461,ESPN+,1069.5,English FA Cup
+TODAY,2026-12-07 02:45 PM EST,TV 2,,Fiorentina,Cagliari,1715,1671,Paramount+,1649.0,Italian Serie A
+TODAY,2026-12-07 03:00 PM EST,TV 1,,Sevilla,Málaga,1725,1677,"ESPN Deportes, ESPN+",1653.0,Spanish LALIGA
+TODAY,2026-12-07 03:15 PM EST,Other Screen,,Alverca,Moreirense,1531,1544,DAZN,1524.5,Portuguese Primeira Liga
+TOMORROW,2026-12-08 12:45 PM EST,TV 1,,Viking FK,Feyenoord Rotterdam,1691,1734,Paramount+,1669.5,UEFA Champions League
+TOMORROW,2026-12-08 12:45 PM EST,TV 2,,Villarreal,Sabah FK,1799,1562,Paramount+,1443.5,UEFA Champions League
+TOMORROW,2026-12-08 02:45 PM EST,Other Screen,,Millwall,Sheffield United,1637,1623,Check listings,1616.0,English League Championship
+TOMORROW,2026-12-08 02:45 PM EST,Other Screen,,Queens Park Rangers,Wolverhampton Wanderers,1613,1726,Paramount+,1556.5,English League Championship
+TOMORROW,2026-12-08 02:45 PM EST,Other Screen,,Blackburn Rovers,Norwich City,1576,1621,Check listings,1553.5,English League Championship
+TOMORROW,2026-12-08 02:45 PM EST,Other Screen,,West Bromwich Albion,Cardiff City,1594,1563,Check listings,1547.5,English League Championship
+TOMORROW,2026-12-08 02:45 PM EST,Other Screen,,Wrexham,Charlton Athletic,1611,1552,Paramount+,1522.5,English League Championship
+TOMORROW,2026-12-08 02:45 PM EST,Other Screen,,Swansea City,Bolton Wanderers,1608,1529,Check listings,1489.5,English League Championship
+TOMORROW,2026-12-08 03:00 PM EST,TV 1,,Barcelona,Manchester City,2031,2027,Paramount+,2025.0,UEFA Champions League
+TOMORROW,2026-12-08 03:00 PM EST,TV 2,,Aston Villa,Paris Saint-Germain,1906,1978,Paramount+,1870.0,UEFA Champions League
+TOMORROW,2026-12-08 03:00 PM EST,TV 3,,AS Roma,Sporting CP,1857,1870,Paramount+,1850.5,UEFA Champions League
+TOMORROW,2026-12-08 03:00 PM EST,Other Screen,,Napoli,Club Brugge,1826,1832,Paramount+,1823.0,UEFA Champions League
+TOMORROW,2026-12-08 03:00 PM EST,Other Screen,,Manchester United,RB Leipzig,1862,1822,Paramount+,1802.0,UEFA Champions League
+TOMORROW,2026-12-08 03:00 PM EST,Other Screen,,AEK Athens,Galatasaray,1700,1807,Paramount+,1646.5,UEFA Champions League
+TOMORROW,2026-12-08 03:00 PM EST,Other Screen,,Bayern Munich,Slavia Prague,2040,1746,Paramount+,1599.0,UEFA Champions League
+TOMORROW,2026-12-08 03:00 PM EST,Other Screen,,West Ham United,Middlesbrough,1782,1651,Paramount+,1585.5,English League Championship
+TOMORROW,2026-12-08 03:00 PM EST,Other Screen,,Birmingham City,Watford,1622,1531,Check listings,1485.5,English League Championship
