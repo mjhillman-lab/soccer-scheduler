@@ -1,54 +1,48 @@
 day_group,match_time_str,tv_assignment,lookin_window,home_team,away_team,home_elo,away_elo,channels,sort_value,league
-TODAY,2026-12-09 12:45 PM EST,TV 1,,Real Betis,Como,1826,1815,Paramount+,1809.5,UEFA Champions League
-TODAY,2026-12-09 12:45 PM EST,TV 2,,Slovan Bratislava,Shakhtar Donetsk,1552,1686,Paramount+,1485.0,UEFA Champions League
-TODAY,2026-12-09 02:00 PM EST,TV 3 (Look-in),02:00 PM-03:00 PM (~60m),Rayo Vallecano,Athletic Club,1745,1767,"ESPN Deportes, ESPN+",1734.0,Spanish LALIGA
-TODAY,2026-12-09 02:45 PM EST,Other Screen,,Derby County,Bristol City,1567,1584,Check listings,1558.5,English League Championship
-TODAY,2026-12-09 02:45 PM EST,Other Screen,,Lincoln City,Stoke City,1610,1555,Paramount+,1527.5,English League Championship
-TODAY,2026-12-09 02:45 PM EST,Other Screen,,Preston North End,Portsmouth,1524,1555,Check listings,1508.5,English League Championship
-TODAY,2026-12-09 03:00 PM EST,TV 1,,Arsenal,Real Madrid,2049,1986,Paramount+,1954.5,UEFA Champions League
-TODAY,2026-12-09 03:00 PM EST,TV 2,,Borussia Dortmund,Internazionale,1888,1944,Paramount+,1860.0,UEFA Champions League
-TODAY,2026-12-09 03:00 PM EST,TV 3,,Lens,Bodo/Glimt,1805,1786,"CBSSN, Paramount+",1776.5,UEFA Champions League
-TODAY,2026-12-09 03:00 PM EST,Other Screen,,Liverpool,FC Porto,1940,1827,Paramount+,1770.5,UEFA Champions League
-TODAY,2026-12-09 03:00 PM EST,Other Screen,,VfB Stuttgart,Lille,1812,1767,Paramount+,1744.5,UEFA Champions League
-TODAY,2026-12-09 03:00 PM EST,Other Screen,,PSV Eindhoven,Atlético Madrid,1784,1916,Paramount+,1718.0,UEFA Champions League
-TODAY,2026-12-09 03:00 PM EST,Other Screen,,Castellón,Eibar,1680,1681,Check listings,1679.5,Spanish LALIGA 2
-TODAY,2026-12-09 03:00 PM EST,Other Screen,,Southampton,Burnley,1705,1647,Paramount+,1618.0,English League Championship
-TODAY,2026-12-09 03:00 PM EST,Other Screen,,Granada,Tenerife,1622,1632,ESPN+,1617.0,Spanish LALIGA 2
-TODAY,2026-12-09 03:00 PM EST,Other Screen,,LASK Linz,Fenerbahce,1639,1781,Paramount+,1568.0,UEFA Champions League
-TODAY,2026-12-09 03:00 PM EST,Other Screen,,FC Andorra,Mallorca,1593,1720,ESPN+,1529.5,Spanish LALIGA 2
-TOMORROW,2026-12-10 10:30 AM EST,TV 1,,Kairat Almaty,Universitatea Craiova,1455,1576,Paramount+,1394.5,UEFA Conference League
-TOMORROW,2026-12-10 12:45 PM EST,TV 1,,Marseille,Celta Vigo,1758,1755,"CBSSN, Paramount+",1753.5,UEFA Europa League
-TOMORROW,2026-12-10 12:45 PM EST,TV 2,,Anderlecht,TSG Hoffenheim,1662,1728,Paramount+,1629.0,UEFA Europa League
-TOMORROW,2026-12-10 12:45 PM EST,TV 3,,Stade Rennais,Dinamo Zagreb,1758,1671,Paramount+,1627.5,UEFA Europa League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,AZ Alkmaar,SK Sturm Graz,1693,1637,Paramount+,1609.0,UEFA Europa League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,F.C. København,FC Lugano,1689,1635,Paramount+,1608.0,UEFA Conference League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,Omonia Nicosia,Celtic,1635,1692,Paramount+,1606.5,UEFA Europa League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,SC Freiburg,Panathinaikos,1785,1647,Paramount+,1578.0,UEFA Conference League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,Hapoel Be'er,Juventus,1624,1828,Paramount+,1522.0,UEFA Europa League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,Jagiellonia Bialystok,Crystal Palace,1616,1818,Paramount+,1515.0,UEFA Europa League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,SK Brann,Braga,1581,1720,Paramount+,1511.5,UEFA Conference League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,Trabzonspor,Jablonec,1647,1540,Paramount+,1486.5,UEFA Conference League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,KuPS Kuopio,CSKA Sofia,1490,1503,Paramount+,1483.5,UEFA Conference League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,NK Celje,Olympiacos,1518,1740,Paramount+,1407.0,UEFA Europa League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,Ararat-Armenia,NEC Nijmegen,1459,1591,Paramount+,1393.0,UEFA Europa League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,Riga FC,Atalanta,1498,1799,Paramount+,1347.5,UEFA Conference League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,Iberia 1999,Red Star Belgrade,1377,1572,Paramount+,1279.5,UEFA Conference League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,Lincoln Red Imps,FC Midtjylland,1349,1720,Paramount+,1163.5,UEFA Conference League
-TOMORROW,2026-12-10 12:45 PM EST,Other Screen,,Getafe,Inter D'Escaldes,1699,1337,Paramount+,1156.0,UEFA Conference League
-TOMORROW,2026-12-10 03:00 PM EST,TV 1,,Lyon,Union St.-Gilloise,1794,1813,"CBSSN, Paramount+",1784.5,UEFA Europa League
-TOMORROW,2026-12-10 03:00 PM EST,TV 2,,Brighton & Hove Albion,AS Monaco,1899,1801,Paramount+,1752.0,UEFA Conference League
-TOMORROW,2026-12-10 03:00 PM EST,TV 3,,AC Milan,Sunderland,1827,1731,Paramount+,1683.0,UEFA Europa League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Lech Poznan,Ferencvaros,1675,1657,Paramount+,1648.0,UEFA Europa League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Bayer Leverkusen,Besiktas,1888,1693,Paramount+,1595.5,UEFA Europa League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Sint-Truidense,Ajax Amsterdam,1622,1689,Paramount+,1588.5,UEFA Conference League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,AGF,FC Twente,1602,1660,Paramount+,1573.0,UEFA Conference League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Hajduk Split,FC Nordsjælland,1589,1652,Paramount+,1557.5,UEFA Conference League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,FC Thun,KAA Gent,1569,1628,Paramount+,1539.5,UEFA Conference League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,AFC Bournemouth,Viktoria Plzen,1865,1638,Paramount+,1524.5,UEFA Europa League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Levski Sofia,Lillestrom,1583,1530,Paramount+,1503.5,UEFA Europa League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Mjällby AIF,Pafos,1534,1602,Paramount+,1500.0,UEFA Conference League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Heart of Midlothian,Borac Banja Luka,1550,1485,Paramount+,1452.5,UEFA Conference League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,RB Salzburg,Sparta Prague,1646,1507,Paramount+,1437.5,UEFA Europa League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Egnatia,Kauno Zalgiris,1415,1398,Paramount+,1389.5,UEFA Conference League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Real Sociedad,Torreense,1791,1449,Paramount+,1278.0,UEFA Europa League
-TOMORROW,2026-12-10 03:00 PM EST,Other Screen,,Benfica,OFI Crete,1863,1472,Paramount+,1276.5,UEFA Europa League
+TODAY,2026-12-10 10:30 AM EST,TV 1,,Kairat Almaty,Universitatea Craiova,1455,1576,Paramount+,1394.5,UEFA Conference League
+TODAY,2026-12-10 12:45 PM EST,TV 1,,Marseille,Celta Vigo,1758,1755,"CBSSN, Paramount+",1753.5,UEFA Europa League
+TODAY,2026-12-10 12:45 PM EST,TV 2,,Anderlecht,TSG Hoffenheim,1662,1728,Paramount+,1629.0,UEFA Europa League
+TODAY,2026-12-10 12:45 PM EST,TV 3,,Stade Rennais,Dinamo Zagreb,1758,1671,Paramount+,1627.5,UEFA Europa League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,AZ Alkmaar,SK Sturm Graz,1693,1637,Paramount+,1609.0,UEFA Europa League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,F.C. København,FC Lugano,1689,1635,Paramount+,1608.0,UEFA Conference League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,Omonia Nicosia,Celtic,1635,1692,Paramount+,1606.5,UEFA Europa League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,SC Freiburg,Panathinaikos,1785,1647,Paramount+,1578.0,UEFA Conference League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,Hapoel Be'er,Juventus,1624,1828,Paramount+,1522.0,UEFA Europa League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,Jagiellonia Bialystok,Crystal Palace,1616,1818,Paramount+,1515.0,UEFA Europa League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,SK Brann,Braga,1581,1720,Paramount+,1511.5,UEFA Conference League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,Trabzonspor,Jablonec,1647,1540,Paramount+,1486.5,UEFA Conference League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,KuPS Kuopio,CSKA Sofia,1490,1503,Paramount+,1483.5,UEFA Conference League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,NK Celje,Olympiacos,1518,1740,Paramount+,1407.0,UEFA Europa League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,Ararat-Armenia,NEC Nijmegen,1459,1591,Paramount+,1393.0,UEFA Europa League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,Riga FC,Atalanta,1498,1799,Paramount+,1347.5,UEFA Conference League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,Iberia 1999,Red Star Belgrade,1377,1572,Paramount+,1279.5,UEFA Conference League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,Lincoln Red Imps,FC Midtjylland,1349,1720,Paramount+,1163.5,UEFA Conference League
+TODAY,2026-12-10 12:45 PM EST,Other Screen,,Getafe,Inter D'Escaldes,1699,1337,Paramount+,1156.0,UEFA Conference League
+TODAY,2026-12-10 03:00 PM EST,TV 1,,Lyon,Union St.-Gilloise,1794,1813,"CBSSN, Paramount+",1784.5,UEFA Europa League
+TODAY,2026-12-10 03:00 PM EST,TV 2,,Brighton & Hove Albion,AS Monaco,1899,1801,Paramount+,1752.0,UEFA Conference League
+TODAY,2026-12-10 03:00 PM EST,TV 3,,AC Milan,Sunderland,1827,1731,Paramount+,1683.0,UEFA Europa League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Lech Poznan,Ferencvaros,1675,1657,Paramount+,1648.0,UEFA Europa League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Bayer Leverkusen,Besiktas,1888,1693,Paramount+,1595.5,UEFA Europa League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Sint-Truidense,Ajax Amsterdam,1622,1689,Paramount+,1588.5,UEFA Conference League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,AGF,FC Twente,1602,1660,Paramount+,1573.0,UEFA Conference League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Hajduk Split,FC Nordsjælland,1589,1652,Paramount+,1557.5,UEFA Conference League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,FC Thun,KAA Gent,1569,1628,Paramount+,1539.5,UEFA Conference League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,AFC Bournemouth,Viktoria Plzen,1865,1638,Paramount+,1524.5,UEFA Europa League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Levski Sofia,Lillestrom,1583,1530,Paramount+,1503.5,UEFA Europa League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Mjällby AIF,Pafos,1534,1602,Paramount+,1500.0,UEFA Conference League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Heart of Midlothian,Borac Banja Luka,1550,1485,Paramount+,1452.5,UEFA Conference League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,RB Salzburg,Sparta Prague,1646,1507,Paramount+,1437.5,UEFA Europa League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Egnatia,Kauno Zalgiris,1415,1398,Paramount+,1389.5,UEFA Conference League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Real Sociedad,Torreense,1791,1449,Paramount+,1278.0,UEFA Europa League
+TODAY,2026-12-10 03:00 PM EST,Other Screen,,Benfica,OFI Crete,1863,1472,Paramount+,1276.5,UEFA Europa League
+TOMORROW,2026-12-11 12:00 PM EST,Other Screen,,Çorum FK,Amed SFK,1582,1692,beIN SPORTS,1527.0,Turkish Super Lig
+TOMORROW,2026-12-11 12:30 PM EST,Other Screen,,1. FC Magdeburg,1. FC Nürnberg,1581,1612,Check listings,1565.5,German 2. Bundesliga
+TOMORROW,2026-12-11 12:30 PM EST,Other Screen,,Arminia Bielefeld,Kaiserslautern,1571,1605,Check listings,1554.0,German 2. Bundesliga
+TOMORROW,2026-12-11 02:30 PM EST,TV 3,,Hamburg SV,Schalke 04,1666,1650,USA Net,1642.0,German Bundesliga
+TOMORROW,2026-12-11 02:30 PM EST,TV 1 (Look-in),02:30 PM-03:00 PM (~30m),Almería,Albacete,1682,1613,ESPN+,1578.5,Spanish LALIGA 2
+TOMORROW,2026-12-11 02:45 PM EST,TV 2,,Udinese,Frosinone,1704,1678,Paramount+,1665.0,Italian Serie A
+TOMORROW,2026-12-11 02:45 PM EST,Other Screen,,AJ Auxerre,Toulouse,1645,1684,beIn Sports,1625.5,French Ligue 1
+TOMORROW,2026-12-11 02:45 PM EST,Other Screen,,Racing Genk,OH Leuven,1681,1504,DAZN,1415.5,Belgian Pro League
+TOMORROW,2026-12-11 03:00 PM EST,TV 1,,Elche,Sevilla,1694,1725,"ESPN Deportes, ESPN+",1678.5,Spanish LALIGA
+TOMORROW,2026-12-11 03:00 PM EST,TV 3 (Look-in),04:25 PM-04:55 PM (~30m),Bolton Wanderers,Wrexham,1529,1611,Paramount+,1488.0,English League Championship
+TOMORROW,2026-12-11 03:15 PM EST,Other Screen,,Académico de Viseu,Arouca,1494,1563,DAZN,1459.5,Portuguese Primeira Liga

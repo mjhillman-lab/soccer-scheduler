@@ -3,36 +3,7 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TODAY'S MATCHES (Wednesday, December 09)
-####################################################################################################################
-
---- 2026-12-09 12:45 PM EST ---
-  [TV 1                    ] [UCL]          Real Betis vs Como                      (1826 vs 1815) Score: 1809.5 [Paramount+]
-  [TV 2                    ] [UCL]          Slovan Bratislava vs Shakhtar Donetsk          (1552 vs 1686) Score: 1485.0 [Paramount+]
-
---- 2026-12-09 02:00 PM EST ---
-  [TV 3 (Look-in) [02:00 PM-03:00 PM (~60m)]] [LaLiga]       Rayo Vallecano vs Athletic Club             (1745 vs 1767) Score: 1734.0 [ESPN Deportes, ESPN+]
-
---- 2026-12-09 02:45 PM EST ---
-  [Other Screen            ] [Championship] Derby County vs Bristol City              (1567 vs 1584) Score: 1558.5 [Check listings]
-  [Other Screen            ] [Championship] Lincoln City vs Stoke City                (1610 vs 1555) Score: 1527.5 [Paramount+]
-  [Other Screen            ] [Championship] Preston North End vs Portsmouth                (1524 vs 1555) Score: 1508.5 [Check listings]
-
---- 2026-12-09 03:00 PM EST ---
-  [TV 1                    ] [UCL]          Arsenal vs Real Madrid               (2049 vs 1986) Score: 1954.5 [Paramount+]
-  [TV 2                    ] [UCL]          Borussia Dortmund vs Internazionale            (1888 vs 1944) Score: 1860.0 [Paramount+]
-  [TV 3                    ] [UCL]          Lens vs Bodo/Glimt                (1805 vs 1786) Score: 1776.5 [CBSSN, Paramount+]
-  [Other Screen            ] [UCL]          Liverpool vs FC Porto                  (1940 vs 1827) Score: 1770.5 [Paramount+]
-  [Other Screen            ] [UCL]          VfB Stuttgart vs Lille                     (1812 vs 1767) Score: 1744.5 [Paramount+]
-  [Other Screen            ] [UCL]          PSV Eindhoven vs Atlético Madrid           (1784 vs 1916) Score: 1718.0 [Paramount+]
-  [Other Screen            ] [LALIGA 2]     Castellón vs Eibar                     (1680 vs 1681) Score: 1679.5 [Check listings]
-  [Other Screen            ] [Championship] Southampton vs Burnley                   (1705 vs 1647) Score: 1618.0 [Paramount+]
-  [Other Screen            ] [LALIGA 2]     Granada vs Tenerife                  (1622 vs 1632) Score: 1617.0 [ESPN+]
-  [Other Screen            ] [UCL]          LASK Linz vs Fenerbahce                (1639 vs 1781) Score: 1568.0 [Paramount+]
-  [Other Screen            ] [LALIGA 2]     FC Andorra vs Mallorca                  (1593 vs 1720) Score: 1529.5 [ESPN+]
-
-####################################################################################################################
-###  TOMORROW'S MATCHES (Thursday, December 10)
+###  TODAY'S MATCHES (Thursday, December 10)
 ####################################################################################################################
 
 --- 2026-12-10 10:30 AM EST ---
@@ -76,3 +47,30 @@
   [Other Screen            ] [UECL]         Egnatia vs Kauno Zalgiris            (1415 vs 1398) Score: 1389.5 [Paramount+]
   [Other Screen            ] [UEL]          Real Sociedad vs Torreense                 (1791 vs 1449) Score: 1278.0 [Paramount+]
   [Other Screen            ] [UEL]          Benfica vs OFI Crete                 (1863 vs 1472) Score: 1276.5 [Paramount+]
+
+####################################################################################################################
+###  TOMORROW'S MATCHES (Friday, December 11)
+####################################################################################################################
+
+--- 2026-12-11 12:00 PM EST ---
+  [Other Screen            ] [Süper Lig]    Çorum FK vs Amed SFK                  (1582 vs 1692) Score: 1527.0 [beIN SPORTS]
+
+--- 2026-12-11 12:30 PM EST ---
+  [Other Screen            ] [2. Bundesliga] 1. FC Magdeburg vs 1. FC Nürnberg            (1581 vs 1612) Score: 1565.5 [Check listings]
+  [Other Screen            ] [2. Bundesliga] Arminia Bielefeld vs Kaiserslautern            (1571 vs 1605) Score: 1554.0 [Check listings]
+
+--- 2026-12-11 02:30 PM EST ---
+  [TV 3                    ] [Bundesliga]   Hamburg SV vs Schalke 04                (1666 vs 1650) Score: 1642.0 [USA Net]
+  [TV 1 (Look-in) [02:30 PM-03:00 PM (~30m)]] [LALIGA 2]     Almería vs Albacete                  (1682 vs 1613) Score: 1578.5 [ESPN+]
+
+--- 2026-12-11 02:45 PM EST ---
+  [TV 2                    ] [Serie A]      Udinese vs Frosinone                 (1704 vs 1678) Score: 1665.0 [Paramount+]
+  [Other Screen            ] [Ligue 1]      AJ Auxerre vs Toulouse                  (1645 vs 1684) Score: 1625.5 [beIn Sports]
+  [Other Screen            ] [Belgian Pro]  Racing Genk vs OH Leuven                 (1681 vs 1504) Score: 1415.5 [DAZN]
+
+--- 2026-12-11 03:00 PM EST ---
+  [TV 1                    ] [LaLiga]       Elche vs Sevilla                   (1694 vs 1725) Score: 1678.5 [ESPN Deportes, ESPN+]
+  [TV 3 (Look-in) [04:25 PM-04:55 PM (~30m)]] [Championship] Bolton Wanderers vs Wrexham                   (1529 vs 1611) Score: 1488.0 [Paramount+]
+
+--- 2026-12-11 03:15 PM EST ---
+  [Other Screen            ] [Liga Portugal] Académico de Viseu vs Arouca                    (1494 vs 1563) Score: 1459.5 [DAZN]
