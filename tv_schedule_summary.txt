@@ -3,22 +3,7 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TODAY'S MATCHES (Tuesday, December 15)
-####################################################################################################################
-
---- 2026-12-15 01:00 PM EST ---
-  [TV 1                    ] [Copa del Rey] CE Europa vs Málaga                    (1545 vs 1677) Score: 1479.0 [ESPN+]
-  [TV 2                    ] [Copa del Rey] Zamora CF vs Real Betis                (1549 vs 1826) Score: 1410.5 [ESPN+]
-
---- 2026-12-15 03:00 PM EST ---
-  [TV 1                    ] [Coppa Italia] Bologna vs Palermo                   (1752 vs 1644) Score: 1590.0 [CBSSN, Paramount+]
-  [TV 2                    ] [Copa del Rey] FC Cartagena vs Sevilla                   (1514 vs 1725) Score: 1408.5 [ESPN+]
-  [TV 3                    ] [Copa del Rey] Antequera CF vs Villarreal                (1520 vs 1799) Score: 1380.5 [ESPN+]
-  [Other Screen            ] [Copa del Rey] Real Zaragoza vs Barcelona                 (1540 vs 2031) Score: 1294.5 [ESPN Deportes, ESPN+]
-  [Other Screen            ] [EFL Cup]      Manchester City vs Bradford City             (2027 vs 1509) Score: 1250.0 [Paramount+]
-
-####################################################################################################################
-###  TOMORROW'S MATCHES (Wednesday, December 16)
+###  TODAY'S MATCHES (Wednesday, December 16)
 ####################################################################################################################
 
 --- 2026-12-16 01:00 PM EST ---
@@ -36,3 +21,34 @@
   [Other Screen            ] [Copa del Rey] Sant Andreu vs Valencia                  (1530 vs 1742) Score: 1424.0 [ESPN+]
   [Other Screen            ] [Copa del Rey] Rayo Majadahonda vs Osasuna                   (1391 vs 1719) Score: 1227.0 [ESPN+]
   [Other Screen            ] [Copa del Rey] Arosa vs Atlético Madrid           (Unrated vs 1916) Score: 842.0  [ESPN+]
+
+####################################################################################################################
+###  TOMORROW'S MATCHES (Thursday, December 17)
+####################################################################################################################
+
+--- 2026-12-17 01:00 PM EST ---
+  [TV 1                    ] [Copa del Rey] FC Andorra vs Tenerife                  (1593 vs 1632) Score: 1573.5 [ESPN+]
+  [TV 2                    ] [Copa del Rey] Cádiz vs Sporting Gijón            (1554 vs 1621) Score: 1520.5 [ESPN+]
+
+--- 2026-12-17 03:00 PM EST ---
+  [TV 1                    ] [UECL]         Ajax Amsterdam vs Getafe                    (1689 vs 1699) Score: 1684.0 [Paramount+]
+  [TV 2                    ] [UECL]         FC Lugano vs Sint-Truidense            (1635 vs 1622) Score: 1615.5 [Paramount+]
+  [TV 3                    ] [UECL]         KAA Gent vs SK Brann                  (1628 vs 1581) Score: 1557.5 [Paramount+]
+  [Other Screen            ] [Copa del Rey] Granada vs Athletic Club             (1622 vs 1767) Score: 1549.5 [ESPN+]
+  [Other Screen            ] [UECL]         Red Star Belgrade vs Trabzonspor               (1572 vs 1647) Score: 1534.5 [Paramount+]
+  [Other Screen            ] [UECL]         Pafos vs Heart of Midlothian       (1602 vs 1550) Score: 1524.0 [Paramount+]
+  [Other Screen            ] [UECL]         FC Midtjylland vs Hajduk Split              (1720 vs 1589) Score: 1523.5 [Paramount+]
+  [Other Screen            ] [UECL]         Panathinaikos vs Brighton & Hove Albion    (1647 vs 1899) Score: 1521.0 [CBSSN, Paramount+]
+  [Other Screen            ] [UECL]         Universitatea Craiova vs F.C. København            (1576 vs 1689) Score: 1519.5 [Paramount+]
+  [Other Screen            ] [UECL]         Borac Banja Luka vs Riga FC                   (1485 vs 1498) Score: 1478.5 [Paramount+]
+  [Other Screen            ] [UECL]         CSKA Sofia vs FC Thun                   (1503 vs 1569) Score: 1470.0 [Paramount+]
+  [Other Screen            ] [UECL]         FC Nordsjælland vs KuPS Kuopio               (1652 vs 1490) Score: 1409.0 [Paramount+]
+  [Other Screen            ] [UECL]         Atalanta vs Mjällby AIF               (1799 vs 1534) Score: 1401.5 [Paramount+]
+  [Other Screen            ] [UECL]         FC Twente vs Kairat Almaty             (1660 vs 1455) Score: 1352.5 [Paramount+]
+  [Other Screen            ] [UECL]         Jablonec vs Iberia 1999               (1540 vs 1377) Score: 1295.5 [Paramount+]
+  [Other Screen            ] [UECL]         Braga vs Egnatia                   (1720 vs 1415) Score: 1262.5 [Paramount+]
+  [Other Screen            ] [EFL Cup]      Fleetwood Town vs Everton                   (1410 vs 1816) Score: 1207.0 [Paramount+]
+  [Other Screen            ] [UECL]         Inter D'Escaldes vs AGF                       (1337 vs 1602) Score: 1204.5 [Paramount+]
+  [Other Screen            ] [UECL]         Kauno Zalgiris vs SC Freiburg               (1398 vs 1785) Score: 1204.5 [Paramount+]
+  [Other Screen            ] [UECL]         AS Monaco vs Lincoln Red Imps          (1801 vs 1349) Score: 1123.0 [Paramount+]
+  [Other Screen            ] [Copa del Rey] Real Ávila vs Real Madrid               (1406 vs 1986) Score: 1116.0 [ESPN Deportes, ESPN+]

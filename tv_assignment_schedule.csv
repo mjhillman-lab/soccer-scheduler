@@ -1,18 +1,34 @@
 day_group,match_time_str,tv_assignment,lookin_window,home_team,away_team,home_elo,away_elo,channels,sort_value,league
-TODAY,2026-12-15 01:00 PM EST,TV 1,,CE Europa,Málaga,1545,1677,ESPN+,1479.0,Spanish Copa del Rey
-TODAY,2026-12-15 01:00 PM EST,TV 2,,Zamora CF,Real Betis,1549,1826,ESPN+,1410.5,Spanish Copa del Rey
-TODAY,2026-12-15 03:00 PM EST,TV 1,,Bologna,Palermo,1752,1644,"CBSSN, Paramount+",1590.0,Coppa Italia
-TODAY,2026-12-15 03:00 PM EST,TV 2,,FC Cartagena,Sevilla,1514,1725,ESPN+,1408.5,Spanish Copa del Rey
-TODAY,2026-12-15 03:00 PM EST,TV 3,,Antequera CF,Villarreal,1520,1799,ESPN+,1380.5,Spanish Copa del Rey
-TODAY,2026-12-15 03:00 PM EST,Other Screen,,Real Zaragoza,Barcelona,1540,2031,"ESPN Deportes, ESPN+",1294.5,Spanish Copa del Rey
-TODAY,2026-12-15 03:00 PM EST,Other Screen,,Manchester City,Bradford City,2027,1509,Paramount+,1250.0,English Carabao Cup
-TOMORROW,2026-12-16 01:00 PM EST,TV 1,,Girona,Alavés,1724,1714,ESPN+,1709.0,Spanish Copa del Rey
-TOMORROW,2026-12-16 01:00 PM EST,TV 3,,Castellón,Albacete,1680,1613,ESPN+,1579.5,Spanish Copa del Rey
-TOMORROW,2026-12-16 01:00 PM EST,TV 2 (Look-in),01:00 PM-02:30 PM (~90m),Reus FC Reddis,Real Sociedad,0,1791,ESPN+,904.5,Spanish Copa del Rey
-TOMORROW,2026-12-16 02:30 PM EST,TV 2,,Crystal Palace,Sunderland,1818,1731,Paramount+,1687.5,English Carabao Cup
-TOMORROW,2026-12-16 03:00 PM EST,TV 1,,Liverpool,AFC Bournemouth,1940,1865,Paramount+,1827.5,English Carabao Cup
-TOMORROW,2026-12-16 03:00 PM EST,TV 3,,Napoli,Fiorentina,1826,1715,Paramount+,1659.5,Coppa Italia
-TOMORROW,2026-12-16 03:00 PM EST,TV 2 (Look-in),04:25 PM-04:55 PM (~30m),Mirandés,Deportivo,1575,1697,ESPN+,1514.0,Spanish Copa del Rey
-TOMORROW,2026-12-16 03:00 PM EST,Other Screen,,Sant Andreu,Valencia,1530,1742,ESPN+,1424.0,Spanish Copa del Rey
-TOMORROW,2026-12-16 03:00 PM EST,Other Screen,,Rayo Majadahonda,Osasuna,1391,1719,ESPN+,1227.0,Spanish Copa del Rey
-TOMORROW,2026-12-16 03:00 PM EST,Other Screen,,Arosa,Atlético Madrid,0,1916,ESPN+,842.0,Spanish Copa del Rey
+TODAY,2026-12-16 01:00 PM EST,TV 1,,Girona,Alavés,1724,1714,ESPN+,1709.0,Spanish Copa del Rey
+TODAY,2026-12-16 01:00 PM EST,TV 3,,Castellón,Albacete,1680,1613,ESPN+,1579.5,Spanish Copa del Rey
+TODAY,2026-12-16 01:00 PM EST,TV 2 (Look-in),01:00 PM-02:30 PM (~90m),Reus FC Reddis,Real Sociedad,0,1791,ESPN+,904.5,Spanish Copa del Rey
+TODAY,2026-12-16 02:30 PM EST,TV 2,,Crystal Palace,Sunderland,1818,1731,Paramount+,1687.5,English Carabao Cup
+TODAY,2026-12-16 03:00 PM EST,TV 1,,Liverpool,AFC Bournemouth,1940,1865,Paramount+,1827.5,English Carabao Cup
+TODAY,2026-12-16 03:00 PM EST,TV 3,,Napoli,Fiorentina,1826,1715,Paramount+,1659.5,Coppa Italia
+TODAY,2026-12-16 03:00 PM EST,TV 2 (Look-in),04:25 PM-04:55 PM (~30m),Mirandés,Deportivo,1575,1697,ESPN+,1514.0,Spanish Copa del Rey
+TODAY,2026-12-16 03:00 PM EST,Other Screen,,Sant Andreu,Valencia,1530,1742,ESPN+,1424.0,Spanish Copa del Rey
+TODAY,2026-12-16 03:00 PM EST,Other Screen,,Rayo Majadahonda,Osasuna,1391,1719,ESPN+,1227.0,Spanish Copa del Rey
+TODAY,2026-12-16 03:00 PM EST,Other Screen,,Arosa,Atlético Madrid,0,1916,ESPN+,842.0,Spanish Copa del Rey
+TOMORROW,2026-12-17 01:00 PM EST,TV 1,,FC Andorra,Tenerife,1593,1632,ESPN+,1573.5,Spanish Copa del Rey
+TOMORROW,2026-12-17 01:00 PM EST,TV 2,,Cádiz,Sporting Gijón,1554,1621,ESPN+,1520.5,Spanish Copa del Rey
+TOMORROW,2026-12-17 03:00 PM EST,TV 1,,Ajax Amsterdam,Getafe,1689,1699,Paramount+,1684.0,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,TV 2,,FC Lugano,Sint-Truidense,1635,1622,Paramount+,1615.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,TV 3,,KAA Gent,SK Brann,1628,1581,Paramount+,1557.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Granada,Athletic Club,1622,1767,ESPN+,1549.5,Spanish Copa del Rey
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Red Star Belgrade,Trabzonspor,1572,1647,Paramount+,1534.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Pafos,Heart of Midlothian,1602,1550,Paramount+,1524.0,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,FC Midtjylland,Hajduk Split,1720,1589,Paramount+,1523.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Panathinaikos,Brighton & Hove Albion,1647,1899,"CBSSN, Paramount+",1521.0,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Universitatea Craiova,F.C. København,1576,1689,Paramount+,1519.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Borac Banja Luka,Riga FC,1485,1498,Paramount+,1478.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,CSKA Sofia,FC Thun,1503,1569,Paramount+,1470.0,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,FC Nordsjælland,KuPS Kuopio,1652,1490,Paramount+,1409.0,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Atalanta,Mjällby AIF,1799,1534,Paramount+,1401.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,FC Twente,Kairat Almaty,1660,1455,Paramount+,1352.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Jablonec,Iberia 1999,1540,1377,Paramount+,1295.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Braga,Egnatia,1720,1415,Paramount+,1262.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Fleetwood Town,Everton,1410,1816,Paramount+,1207.0,English Carabao Cup
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Inter D'Escaldes,AGF,1337,1602,Paramount+,1204.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Kauno Zalgiris,SC Freiburg,1398,1785,Paramount+,1204.5,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,AS Monaco,Lincoln Red Imps,1801,1349,Paramount+,1123.0,UEFA Conference League
+TOMORROW,2026-12-17 03:00 PM EST,Other Screen,,Real Ávila,Real Madrid,1406,1986,"ESPN Deportes, ESPN+",1116.0,Spanish Copa del Rey
