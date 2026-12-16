@@ -3,30 +3,7 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TODAY'S MATCHES (Monday, December 14)
-####################################################################################################################
-
---- 2026-12-14 12:00 PM EST ---
-  [Other Screen            ] [Süper Lig]    Gaziantep FK vs Besiktas                  (1545 vs 1693) Score: 1471.0 [beIN SPORTS]
-
---- 2026-12-14 12:30 PM EST ---
-  [TV 1                    ] [Serie A]      Atalanta vs Genoa                     (1799 vs 1666) Score: 1599.5 [Paramount+]
-
---- 2026-12-14 02:30 PM EST ---
-  [TV 2                    ] [LALIGA 2]     Eldense vs FC Andorra                (1591 vs 1593) Score: 1590.0 [ESPN+]
-
---- 2026-12-14 02:45 PM EST ---
-  [Other Screen            ] [Serie A]      Juventus vs Monza                     (1828 vs 1636) Score: 1540.0 [Paramount+]
-
---- 2026-12-14 03:00 PM EST ---
-  [TV 1                    ] [LaLiga]       Espanyol vs Celta Vigo                (1712 vs 1755) Score: 1690.5 [ESPN Deportes, ESPN+]
-  [TV 3                    ] [EPL]          Hull City vs Tottenham Hotspur         (1636 vs 1803) Score: 1552.5 [USA Net, Universo]
-
---- 2026-12-14 03:15 PM EST ---
-  [Other Screen            ] [Liga Portugal] Benfica vs Braga                     (1863 vs 1720) Score: 1648.5 [DAZN]
-
-####################################################################################################################
-###  TOMORROW'S MATCHES (Tuesday, December 15)
+###  TODAY'S MATCHES (Tuesday, December 15)
 ####################################################################################################################
 
 --- 2026-12-15 01:00 PM EST ---
@@ -34,8 +11,28 @@
   [TV 2                    ] [Copa del Rey] Zamora CF vs Real Betis                (1549 vs 1826) Score: 1410.5 [ESPN+]
 
 --- 2026-12-15 03:00 PM EST ---
-  [TV 1                    ] [Coppa Italia] Bologna vs Palermo                   (1752 vs 1644) Score: 1590.0 [Paramount+]
+  [TV 1                    ] [Coppa Italia] Bologna vs Palermo                   (1752 vs 1644) Score: 1590.0 [CBSSN, Paramount+]
   [TV 2                    ] [Copa del Rey] FC Cartagena vs Sevilla                   (1514 vs 1725) Score: 1408.5 [ESPN+]
   [TV 3                    ] [Copa del Rey] Antequera CF vs Villarreal                (1520 vs 1799) Score: 1380.5 [ESPN+]
   [Other Screen            ] [Copa del Rey] Real Zaragoza vs Barcelona                 (1540 vs 2031) Score: 1294.5 [ESPN Deportes, ESPN+]
   [Other Screen            ] [EFL Cup]      Manchester City vs Bradford City             (2027 vs 1509) Score: 1250.0 [Paramount+]
+
+####################################################################################################################
+###  TOMORROW'S MATCHES (Wednesday, December 16)
+####################################################################################################################
+
+--- 2026-12-16 01:00 PM EST ---
+  [TV 1                    ] [Copa del Rey] Girona vs Alavés                    (1724 vs 1714) Score: 1709.0 [ESPN+]
+  [TV 3                    ] [Copa del Rey] Castellón vs Albacete                  (1680 vs 1613) Score: 1579.5 [ESPN+]
+  [TV 2 (Look-in) [01:00 PM-02:30 PM (~90m)]] [Copa del Rey] Reus FC Reddis vs Real Sociedad             (Unrated vs 1791) Score: 904.5  [ESPN+]
+
+--- 2026-12-16 02:30 PM EST ---
+  [TV 2                    ] [EFL Cup]      Crystal Palace vs Sunderland                (1818 vs 1731) Score: 1687.5 [Paramount+]
+
+--- 2026-12-16 03:00 PM EST ---
+  [TV 1                    ] [EFL Cup]      Liverpool vs AFC Bournemouth           (1940 vs 1865) Score: 1827.5 [Paramount+]
+  [TV 3                    ] [Coppa Italia] Napoli vs Fiorentina                (1826 vs 1715) Score: 1659.5 [Paramount+]
+  [TV 2 (Look-in) [04:25 PM-04:55 PM (~30m)]] [Copa del Rey] Mirandés vs Deportivo                 (1575 vs 1697) Score: 1514.0 [ESPN+]
+  [Other Screen            ] [Copa del Rey] Sant Andreu vs Valencia                  (1530 vs 1742) Score: 1424.0 [ESPN+]
+  [Other Screen            ] [Copa del Rey] Rayo Majadahonda vs Osasuna                   (1391 vs 1719) Score: 1227.0 [ESPN+]
+  [Other Screen            ] [Copa del Rey] Arosa vs Atlético Madrid           (Unrated vs 1916) Score: 842.0  [ESPN+]

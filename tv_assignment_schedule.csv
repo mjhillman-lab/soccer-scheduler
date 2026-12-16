@@ -1,15 +1,18 @@
 day_group,match_time_str,tv_assignment,lookin_window,home_team,away_team,home_elo,away_elo,channels,sort_value,league
-TODAY,2026-12-14 12:00 PM EST,Other Screen,,Gaziantep FK,Besiktas,1545,1693,beIN SPORTS,1471.0,Turkish Super Lig
-TODAY,2026-12-14 12:30 PM EST,TV 1,,Atalanta,Genoa,1799,1666,Paramount+,1599.5,Italian Serie A
-TODAY,2026-12-14 02:30 PM EST,TV 2,,Eldense,FC Andorra,1591,1593,ESPN+,1590.0,Spanish LALIGA 2
-TODAY,2026-12-14 02:45 PM EST,Other Screen,,Juventus,Monza,1828,1636,Paramount+,1540.0,Italian Serie A
-TODAY,2026-12-14 03:00 PM EST,TV 1,,Espanyol,Celta Vigo,1712,1755,"ESPN Deportes, ESPN+",1690.5,Spanish LALIGA
-TODAY,2026-12-14 03:00 PM EST,TV 3,,Hull City,Tottenham Hotspur,1636,1803,"USA Net, Universo",1552.5,English Premier League
-TODAY,2026-12-14 03:15 PM EST,Other Screen,,Benfica,Braga,1863,1720,DAZN,1648.5,Portuguese Primeira Liga
-TOMORROW,2026-12-15 01:00 PM EST,TV 1,,CE Europa,Málaga,1545,1677,ESPN+,1479.0,Spanish Copa del Rey
-TOMORROW,2026-12-15 01:00 PM EST,TV 2,,Zamora CF,Real Betis,1549,1826,ESPN+,1410.5,Spanish Copa del Rey
-TOMORROW,2026-12-15 03:00 PM EST,TV 1,,Bologna,Palermo,1752,1644,Paramount+,1590.0,Coppa Italia
-TOMORROW,2026-12-15 03:00 PM EST,TV 2,,FC Cartagena,Sevilla,1514,1725,ESPN+,1408.5,Spanish Copa del Rey
-TOMORROW,2026-12-15 03:00 PM EST,TV 3,,Antequera CF,Villarreal,1520,1799,ESPN+,1380.5,Spanish Copa del Rey
-TOMORROW,2026-12-15 03:00 PM EST,Other Screen,,Real Zaragoza,Barcelona,1540,2031,"ESPN Deportes, ESPN+",1294.5,Spanish Copa del Rey
-TOMORROW,2026-12-15 03:00 PM EST,Other Screen,,Manchester City,Bradford City,2027,1509,Paramount+,1250.0,English Carabao Cup
+TODAY,2026-12-15 01:00 PM EST,TV 1,,CE Europa,Málaga,1545,1677,ESPN+,1479.0,Spanish Copa del Rey
+TODAY,2026-12-15 01:00 PM EST,TV 2,,Zamora CF,Real Betis,1549,1826,ESPN+,1410.5,Spanish Copa del Rey
+TODAY,2026-12-15 03:00 PM EST,TV 1,,Bologna,Palermo,1752,1644,"CBSSN, Paramount+",1590.0,Coppa Italia
+TODAY,2026-12-15 03:00 PM EST,TV 2,,FC Cartagena,Sevilla,1514,1725,ESPN+,1408.5,Spanish Copa del Rey
+TODAY,2026-12-15 03:00 PM EST,TV 3,,Antequera CF,Villarreal,1520,1799,ESPN+,1380.5,Spanish Copa del Rey
+TODAY,2026-12-15 03:00 PM EST,Other Screen,,Real Zaragoza,Barcelona,1540,2031,"ESPN Deportes, ESPN+",1294.5,Spanish Copa del Rey
+TODAY,2026-12-15 03:00 PM EST,Other Screen,,Manchester City,Bradford City,2027,1509,Paramount+,1250.0,English Carabao Cup
+TOMORROW,2026-12-16 01:00 PM EST,TV 1,,Girona,Alavés,1724,1714,ESPN+,1709.0,Spanish Copa del Rey
+TOMORROW,2026-12-16 01:00 PM EST,TV 3,,Castellón,Albacete,1680,1613,ESPN+,1579.5,Spanish Copa del Rey
+TOMORROW,2026-12-16 01:00 PM EST,TV 2 (Look-in),01:00 PM-02:30 PM (~90m),Reus FC Reddis,Real Sociedad,0,1791,ESPN+,904.5,Spanish Copa del Rey
+TOMORROW,2026-12-16 02:30 PM EST,TV 2,,Crystal Palace,Sunderland,1818,1731,Paramount+,1687.5,English Carabao Cup
+TOMORROW,2026-12-16 03:00 PM EST,TV 1,,Liverpool,AFC Bournemouth,1940,1865,Paramount+,1827.5,English Carabao Cup
+TOMORROW,2026-12-16 03:00 PM EST,TV 3,,Napoli,Fiorentina,1826,1715,Paramount+,1659.5,Coppa Italia
+TOMORROW,2026-12-16 03:00 PM EST,TV 2 (Look-in),04:25 PM-04:55 PM (~30m),Mirandés,Deportivo,1575,1697,ESPN+,1514.0,Spanish Copa del Rey
+TOMORROW,2026-12-16 03:00 PM EST,Other Screen,,Sant Andreu,Valencia,1530,1742,ESPN+,1424.0,Spanish Copa del Rey
+TOMORROW,2026-12-16 03:00 PM EST,Other Screen,,Rayo Majadahonda,Osasuna,1391,1719,ESPN+,1227.0,Spanish Copa del Rey
+TOMORROW,2026-12-16 03:00 PM EST,Other Screen,,Arosa,Atlético Madrid,0,1916,ESPN+,842.0,Spanish Copa del Rey
