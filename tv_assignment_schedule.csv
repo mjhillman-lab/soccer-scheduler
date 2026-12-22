@@ -1,9 +1,3 @@
 day_group,match_time_str,tv_assignment,lookin_window,home_team,away_team,home_elo,away_elo,channels,sort_value,league
-TODAY,2026-12-21 12:00 PM EST,Other Screen,,Trabzonspor,Kocaelispor,1647,1576,beIN SPORTS,1540.5,Turkish Super Lig
-TODAY,2026-12-21 01:45 PM EST,Other Screen,,Rio Ave,Benfica,1500,1863,DAZN,1318.5,Portuguese Primeira Liga
-TODAY,2026-12-21 02:30 PM EST,TV 3,,RC Celta Fortuna,Eldense,1580,1591,ESPN+,1574.5,Spanish LALIGA 2
-TODAY,2026-12-21 03:00 PM EST,TV 1,,Chelsea,Aston Villa,1896,1906,"USA Net, Universo",1891.0,English Premier League
-TODAY,2026-12-21 03:00 PM EST,TV 2,,Athletic Club,Real Betis,1767,1826,ESPN+,1737.5,Spanish LALIGA
-TODAY,2026-12-21 03:45 PM EST,Other Screen,,FC Famalicao,FC Porto,1602,1827,DAZN,1489.5,Portuguese Primeira Liga
-TOMORROW,2026-12-22 01:45 PM EST,Other Screen,,Braga,Académico de Viseu,1720,1494,DAZN,1381.0,Portuguese Primeira Liga
-TOMORROW,2026-12-22 03:45 PM EST,Other Screen,,Sporting CP,Estoril,1870,1521,DAZN,1346.5,Portuguese Primeira Liga
+TODAY,2026-12-22 01:45 PM EST,Other Screen,,Braga,Académico de Viseu,1720,1494,DAZN,1381.0,Portuguese Primeira Liga
+TODAY,2026-12-22 03:45 PM EST,Other Screen,,Sporting CP,Estoril,1870,1521,DAZN,1346.5,Portuguese Primeira Liga

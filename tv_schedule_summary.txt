@@ -3,27 +3,7 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TODAY'S MATCHES (Monday, December 21)
-####################################################################################################################
-
---- 2026-12-21 12:00 PM EST ---
-  [Other Screen            ] [Süper Lig]    Trabzonspor vs Kocaelispor               (1647 vs 1576) Score: 1540.5 [beIN SPORTS]
-
---- 2026-12-21 01:45 PM EST ---
-  [Other Screen            ] [Liga Portugal] Rio Ave vs Benfica                   (1500 vs 1863) Score: 1318.5 [DAZN]
-
---- 2026-12-21 02:30 PM EST ---
-  [TV 3                    ] [LALIGA 2]     RC Celta Fortuna vs Eldense                   (1580 vs 1591) Score: 1574.5 [ESPN+]
-
---- 2026-12-21 03:00 PM EST ---
-  [TV 1                    ] [EPL]          Chelsea vs Aston Villa               (1896 vs 1906) Score: 1891.0 [USA Net, Universo]
-  [TV 2                    ] [LaLiga]       Athletic Club vs Real Betis                (1767 vs 1826) Score: 1737.5 [ESPN+]
-
---- 2026-12-21 03:45 PM EST ---
-  [Other Screen            ] [Liga Portugal] FC Famalicao vs FC Porto                  (1602 vs 1827) Score: 1489.5 [DAZN]
-
-####################################################################################################################
-###  TOMORROW'S MATCHES (Tuesday, December 22)
+###  TODAY'S MATCHES (Tuesday, December 22)
 ####################################################################################################################
 
 --- 2026-12-22 01:45 PM EST ---
