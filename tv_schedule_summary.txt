@@ -3,7 +3,7 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TOMORROW'S MATCHES (Saturday, December 26)
+###  TODAY'S MATCHES (Saturday, December 26)
 ####################################################################################################################
 
 --- 2026-12-26 07:30 AM EST ---
@@ -41,3 +41,31 @@
 
 --- 2026-12-26 03:00 PM EST ---
   [TV 1                    ] [EPL]          Newcastle United vs Manchester City           (1861 vs 2027) Score: 1778.0 [NBC, Tele, Universo]
+
+####################################################################################################################
+###  TOMORROW'S MATCHES (Sunday, December 27)
+####################################################################################################################
+
+--- 2026-12-27 07:30 AM EST ---
+  [Other Screen            ] [Belgian Pro]  Anderlecht vs Sint-Truidense            (1662 vs 1622) Score: 1602.0 [DAZN]
+
+--- 2026-12-27 09:00 AM EST ---
+  [TV 1                    ] [EPL]          Coventry City vs Chelsea                   (1686 vs 1896) Score: 1581.0 [USA Net, Tele]
+
+--- 2026-12-27 10:00 AM EST ---
+  [Other Screen            ] [Belgian Pro]  Racing Genk vs Lommel SK                 (1681 vs 1502) Score: 1412.5 [DAZN]
+
+--- 2026-12-27 10:30 AM EST ---
+  [Other Screen            ] [Liga Portugal] Santa Clara vs Estrela                   (1568 vs 1503) Score: 1470.5 [DAZN]
+
+--- 2026-12-27 11:30 AM EST ---
+  [TV 1                    ] [EPL]          Manchester United vs Nottingham Forest         (1862 vs 1795) Score: 1761.5 [USA Net, Tele]
+
+--- 2026-12-27 12:30 PM EST ---
+  [Other Screen            ] [Belgian Pro]  KAA Gent vs Antwerp                   (1628 vs 1586) Score: 1565.0 [DAZN]
+
+--- 2026-12-27 01:15 PM EST ---
+  [Other Screen            ] [Belgian Pro]  KV Mechelen vs Zulte-Waregem             (1545 vs 1575) Score: 1530.0 [DAZN]
+
+--- 2026-12-27 02:00 PM EST ---
+  [TV 1                    ] [EPL]          Crystal Palace vs Arsenal                   (1818 vs 2049) Score: 1702.5 [NBC, Tele]
