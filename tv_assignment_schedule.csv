@@ -1,12 +1,21 @@
 day_group,match_time_str,tv_assignment,lookin_window,home_team,away_team,home_elo,away_elo,channels,sort_value,league
-TODAY,2026-12-27 07:30 AM EST,Other Screen,,Anderlecht,Sint-Truidense,1662,1622,DAZN,1602.0,Belgian Pro League
-TODAY,2026-12-27 09:00 AM EST,TV 1,,Coventry City,Chelsea,1686,1896,"USA Net, Tele",1581.0,English Premier League
-TODAY,2026-12-27 10:00 AM EST,Other Screen,,Racing Genk,Lommel SK,1681,1502,DAZN,1412.5,Belgian Pro League
-TODAY,2026-12-27 10:30 AM EST,Other Screen,,Santa Clara,Estrela,1568,1503,DAZN,1470.5,Portuguese Primeira Liga
-TODAY,2026-12-27 11:30 AM EST,TV 1,,Manchester United,Nottingham Forest,1862,1795,"USA Net, Tele",1761.5,English Premier League
-TODAY,2026-12-27 12:30 PM EST,Other Screen,,KAA Gent,Antwerp,1628,1586,DAZN,1565.0,Belgian Pro League
-TODAY,2026-12-27 01:15 PM EST,Other Screen,,KV Mechelen,Zulte-Waregem,1545,1575,DAZN,1530.0,Belgian Pro League
-TODAY,2026-12-27 02:00 PM EST,TV 1,,Crystal Palace,Arsenal,1818,2049,"NBC, Tele",1702.5,English Premier League
-TOMORROW,2026-12-28 01:00 PM EST,Other Screen,,Maritimo,Braga,1488,1720,DAZN,1372.0,Portuguese Primeira Liga
-TOMORROW,2026-12-28 01:45 PM EST,Other Screen,,Gil Vicente,Arouca,1564,1563,DAZN,1562.5,Portuguese Primeira Liga
-TOMORROW,2026-12-28 03:45 PM EST,Other Screen,,FC Porto,C.D. Nacional,1827,1642,DAZN,1549.5,Portuguese Primeira Liga
+TODAY,2026-12-28 01:00 PM EST,Other Screen,,Maritimo,Braga,1488,1720,DAZN,1372.0,Portuguese Primeira Liga
+TODAY,2026-12-28 01:45 PM EST,Other Screen,,Gil Vicente,Arouca,1564,1563,DAZN,1562.5,Portuguese Primeira Liga
+TODAY,2026-12-28 03:45 PM EST,Other Screen,,FC Porto,C.D. Nacional,1827,1642,DAZN,1549.5,Portuguese Primeira Liga
+TOMORROW,2026-12-29 01:00 PM EST,Other Screen,,Wrexham,Blackburn Rovers,1611,1576,Check listings,1558.5,English League Championship
+TOMORROW,2026-12-29 01:45 PM EST,Other Screen,,Casa Pia,FC Famalicao,1483,1602,DAZN,1423.5,Portuguese Primeira Liga
+TOMORROW,2026-12-29 02:30 PM EST,TV 1,,Tottenham Hotspur,Brighton & Hove Albion,1803,1899,Peacock,1755.0,English Premier League
+TOMORROW,2026-12-29 02:30 PM EST,TV 3,,Hull City,Leeds United,1636,1814,Peacock,1547.0,English Premier League
+TOMORROW,2026-12-29 02:45 PM EST,Other Screen,,Swansea City,Queens Park Rangers,1608,1613,Check listings,1605.5,English League Championship
+TOMORROW,2026-12-29 02:45 PM EST,Other Screen,,Burnley,Lincoln City,1647,1610,Check listings,1591.5,English League Championship
+TOMORROW,2026-12-29 02:45 PM EST,Other Screen,,Bristol City,Stoke City,1584,1555,Check listings,1540.5,English League Championship
+TOMORROW,2026-12-29 02:45 PM EST,Other Screen,,Derby County,Sheffield United,1567,1623,Check listings,1539.0,English League Championship
+TOMORROW,2026-12-29 02:45 PM EST,Other Screen,,Norwich City,Charlton Athletic,1621,1552,Check listings,1517.5,English League Championship
+TOMORROW,2026-12-29 02:45 PM EST,Other Screen,,Millwall,Portsmouth,1637,1555,Check listings,1514.0,English League Championship
+TOMORROW,2026-12-29 02:45 PM EST,Other Screen,,West Bromwich Albion,Preston North End,1594,1524,Check listings,1489.0,English League Championship
+TOMORROW,2026-12-29 02:45 PM EST,Other Screen,,Middlesbrough,Bolton Wanderers,1651,1529,Check listings,1468.0,English League Championship
+TOMORROW,2026-12-29 02:45 PM EST,Other Screen,,Watford,Wolverhampton Wanderers,1531,1726,Check listings,1433.5,English League Championship
+TOMORROW,2026-12-29 03:00 PM EST,Other Screen,,Birmingham City,Cardiff City,1622,1563,Check listings,1533.5,English League Championship
+TOMORROW,2026-12-29 03:15 PM EST,TV 2,,Everton,Manchester City,1816,2027,"USA Net, Universo",1710.5,English Premier League
+TOMORROW,2026-12-29 03:15 PM EST,Other Screen,,Southampton,West Ham United,1705,1782,Check listings,1666.5,English League Championship
+TOMORROW,2026-12-29 03:45 PM EST,Other Screen,,Benfica,Sporting CP,1863,1870,DAZN,1859.5,Portuguese Primeira Liga
