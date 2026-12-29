@@ -3,20 +3,7 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TODAY'S MATCHES (Monday, December 28)
-####################################################################################################################
-
---- 2026-12-28 01:00 PM EST ---
-  [Other Screen            ] [Liga Portugal] Maritimo vs Braga                     (1488 vs 1720) Score: 1372.0 [DAZN]
-
---- 2026-12-28 01:45 PM EST ---
-  [Other Screen            ] [Liga Portugal] Gil Vicente vs Arouca                    (1564 vs 1563) Score: 1562.5 [DAZN]
-
---- 2026-12-28 03:45 PM EST ---
-  [Other Screen            ] [Liga Portugal] FC Porto vs C.D. Nacional             (1827 vs 1642) Score: 1549.5 [DAZN]
-
-####################################################################################################################
-###  TOMORROW'S MATCHES (Tuesday, December 29)
+###  TODAY'S MATCHES (Tuesday, December 29)
 ####################################################################################################################
 
 --- 2026-12-29 01:00 PM EST ---
@@ -49,3 +36,19 @@
 
 --- 2026-12-29 03:45 PM EST ---
   [Other Screen            ] [Liga Portugal] Benfica vs Sporting CP               (1863 vs 1870) Score: 1859.5 [DAZN]
+
+####################################################################################################################
+###  TOMORROW'S MATCHES (Wednesday, December 30)
+####################################################################################################################
+
+--- 2026-12-30 02:30 PM EST ---
+  [TV 2                    ] [EPL]          Crystal Palace vs AFC Bournemouth           (1818 vs 1865) Score: 1794.5 [Peacock]
+  [TV 3                    ] [EPL]          Newcastle United vs Nottingham Forest         (1861 vs 1795) Score: 1762.0 [Peacock]
+  [TV 1 (Look-in) [02:30 PM-03:15 PM (~45m)]] [EPL]          Fulham vs Arsenal                   (1801 vs 2049) Score: 1677.0 [Peacock]
+  [Other Screen            ] [EPL]          Manchester United vs Sunderland                (1862 vs 1731) Score: 1665.5 [Peacock]
+  [Other Screen            ] [EPL]          Coventry City vs Brentford                 (1686 vs 1859) Score: 1599.5 [Peacock]
+
+--- 2026-12-30 03:15 PM EST ---
+  [TV 1                    ] [EPL]          Aston Villa vs Liverpool                 (1906 vs 1940) Score: 1889.0 [USA Net, Universo]
+  [TV 2 (Look-in) [04:25 PM-05:10 PM (~45m)]] [EPL]          Ipswich Town vs Chelsea                   (1700 vs 1896) Score: 1602.0 [Peacock]
+  [Other Screen            ] [Liga Portugal] Estoril vs Alverca                   (1521 vs 1531) Score: 1516.0 [DAZN]
