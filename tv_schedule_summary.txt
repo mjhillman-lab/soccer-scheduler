@@ -3,42 +3,7 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TODAY'S MATCHES (Tuesday, December 29)
-####################################################################################################################
-
---- 2026-12-29 01:00 PM EST ---
-  [Other Screen            ] [Championship] Wrexham vs Blackburn Rovers          (1611 vs 1576) Score: 1558.5 [Check listings]
-
---- 2026-12-29 01:45 PM EST ---
-  [Other Screen            ] [Liga Portugal] Casa Pia vs FC Famalicao              (1483 vs 1602) Score: 1423.5 [DAZN]
-
---- 2026-12-29 02:30 PM EST ---
-  [TV 1                    ] [EPL]          Tottenham Hotspur vs Brighton & Hove Albion    (1803 vs 1899) Score: 1755.0 [Peacock]
-  [TV 3                    ] [EPL]          Hull City vs Leeds United              (1636 vs 1814) Score: 1547.0 [Peacock]
-
---- 2026-12-29 02:45 PM EST ---
-  [Other Screen            ] [Championship] Swansea City vs Queens Park Rangers       (1608 vs 1613) Score: 1605.5 [Check listings]
-  [Other Screen            ] [Championship] Burnley vs Lincoln City              (1647 vs 1610) Score: 1591.5 [Check listings]
-  [Other Screen            ] [Championship] Bristol City vs Stoke City                (1584 vs 1555) Score: 1540.5 [Check listings]
-  [Other Screen            ] [Championship] Derby County vs Sheffield United          (1567 vs 1623) Score: 1539.0 [Check listings]
-  [Other Screen            ] [Championship] Norwich City vs Charlton Athletic         (1621 vs 1552) Score: 1517.5 [Check listings]
-  [Other Screen            ] [Championship] Millwall vs Portsmouth                (1637 vs 1555) Score: 1514.0 [Check listings]
-  [Other Screen            ] [Championship] West Bromwich Albion vs Preston North End         (1594 vs 1524) Score: 1489.0 [Check listings]
-  [Other Screen            ] [Championship] Middlesbrough vs Bolton Wanderers          (1651 vs 1529) Score: 1468.0 [Check listings]
-  [Other Screen            ] [Championship] Watford vs Wolverhampton Wanderers   (1531 vs 1726) Score: 1433.5 [Check listings]
-
---- 2026-12-29 03:00 PM EST ---
-  [Other Screen            ] [Championship] Birmingham City vs Cardiff City              (1622 vs 1563) Score: 1533.5 [Check listings]
-
---- 2026-12-29 03:15 PM EST ---
-  [TV 2                    ] [EPL]          Everton vs Manchester City           (1816 vs 2027) Score: 1710.5 [USA Net, Universo]
-  [Other Screen            ] [Championship] Southampton vs West Ham United           (1705 vs 1782) Score: 1666.5 [Check listings]
-
---- 2026-12-29 03:45 PM EST ---
-  [Other Screen            ] [Liga Portugal] Benfica vs Sporting CP               (1863 vs 1870) Score: 1859.5 [DAZN]
-
-####################################################################################################################
-###  TOMORROW'S MATCHES (Wednesday, December 30)
+###  TODAY'S MATCHES (Wednesday, December 30)
 ####################################################################################################################
 
 --- 2026-12-30 02:30 PM EST ---
