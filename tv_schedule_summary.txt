@@ -3,17 +3,26 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TODAY'S MATCHES (Wednesday, December 30)
+###  TOMORROW'S MATCHES (Friday, January 01)
 ####################################################################################################################
 
---- 2026-12-30 02:30 PM EST ---
-  [TV 2                    ] [EPL]          Crystal Palace vs AFC Bournemouth           (1818 vs 1865) Score: 1794.5 [Peacock]
-  [TV 3                    ] [EPL]          Newcastle United vs Nottingham Forest         (1861 vs 1795) Score: 1762.0 [Peacock]
-  [TV 1 (Look-in) [02:30 PM-03:15 PM (~45m)]] [EPL]          Fulham vs Arsenal                   (1801 vs 2049) Score: 1677.0 [Peacock]
-  [Other Screen            ] [EPL]          Manchester United vs Sunderland                (1862 vs 1731) Score: 1665.5 [Peacock]
-  [Other Screen            ] [EPL]          Coventry City vs Brentford                 (1686 vs 1859) Score: 1599.5 [Peacock]
+--- 2027-01-01 07:30 AM EST ---
+  [TV 1                    ] [Championship] Millwall vs Wolverhampton Wanderers   (1637 vs 1726) Score: 1592.5 [Paramount+]
 
---- 2026-12-30 03:15 PM EST ---
-  [TV 1                    ] [EPL]          Aston Villa vs Liverpool                 (1906 vs 1940) Score: 1889.0 [USA Net, Universo]
-  [TV 2 (Look-in) [04:25 PM-05:10 PM (~45m)]] [EPL]          Ipswich Town vs Chelsea                   (1700 vs 1896) Score: 1602.0 [Peacock]
-  [Other Screen            ] [Liga Portugal] Estoril vs Alverca                   (1521 vs 1531) Score: 1516.0 [DAZN]
+--- 2027-01-01 10:00 AM EST ---
+  [Other Screen            ] [Championship] Norwich City vs Lincoln City              (1621 vs 1610) Score: 1604.5 [Check listings]
+  [Other Screen            ] [Championship] Derby County vs Blackburn Rovers          (1567 vs 1576) Score: 1562.5 [Check listings]
+  [Other Screen            ] [Championship] West Bromwich Albion vs Stoke City                (1594 vs 1555) Score: 1535.5 [Check listings]
+  [Other Screen            ] [Championship] Swansea City vs Charlton Athletic         (1608 vs 1552) Score: 1524.0 [Check listings]
+  [TV 1                    ] [Championship] Birmingham City vs Portsmouth                (1622 vs 1555) Score: 1521.5 [Paramount+]
+  [Other Screen            ] [Championship] Southampton vs Cardiff City              (1705 vs 1563) Score: 1492.0 [Check listings]
+  [Other Screen            ] [Championship] Watford vs Queens Park Rangers       (1531 vs 1613) Score: 1490.0 [Check listings]
+  [TV 2                    ] [Championship] Wrexham vs Bolton Wanderers          (1611 vs 1529) Score: 1488.0 [Paramount+]
+  [TV 3                    ] [Championship] Bristol City vs West Ham United           (1584 vs 1782) Score: 1485.0 [Paramount+]
+  [Other Screen            ] [Championship] Middlesbrough vs Preston North End         (1651 vs 1524) Score: 1460.5 [Paramount+]
+
+--- 2027-01-01 12:30 PM EST ---
+  [Other Screen            ] [Championship] Burnley vs Sheffield United          (1647 vs 1623) Score: 1611.0 [Check listings]
+
+--- 2027-01-01 03:00 PM EST ---
+  [TV 1                    ] [EPL]          Leeds United vs Everton                   (1814 vs 1816) Score: 1813.0 [USA Net, Universo]
