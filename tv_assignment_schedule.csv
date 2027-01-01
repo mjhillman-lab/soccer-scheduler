@@ -1,14 +1,40 @@
 day_group,match_time_str,tv_assignment,lookin_window,home_team,away_team,home_elo,away_elo,channels,sort_value,league
-TOMORROW,2027-01-01 07:30 AM EST,TV 1,,Millwall,Wolverhampton Wanderers,1637,1726,Paramount+,1592.5,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,Other Screen,,Norwich City,Lincoln City,1621,1610,Check listings,1604.5,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,Other Screen,,Derby County,Blackburn Rovers,1567,1576,Check listings,1562.5,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,Other Screen,,West Bromwich Albion,Stoke City,1594,1555,Check listings,1535.5,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,Other Screen,,Swansea City,Charlton Athletic,1608,1552,Check listings,1524.0,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,TV 1,,Birmingham City,Portsmouth,1622,1555,Paramount+,1521.5,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,Other Screen,,Southampton,Cardiff City,1705,1563,Check listings,1492.0,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,Other Screen,,Watford,Queens Park Rangers,1531,1613,Check listings,1490.0,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,TV 2,,Wrexham,Bolton Wanderers,1611,1529,Paramount+,1488.0,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,TV 3,,Bristol City,West Ham United,1584,1782,Paramount+,1485.0,English League Championship
-TOMORROW,2027-01-01 10:00 AM EST,Other Screen,,Middlesbrough,Preston North End,1651,1524,Paramount+,1460.5,English League Championship
-TOMORROW,2027-01-01 12:30 PM EST,Other Screen,,Burnley,Sheffield United,1647,1623,Check listings,1611.0,English League Championship
-TOMORROW,2027-01-01 03:00 PM EST,TV 1,,Leeds United,Everton,1814,1816,"USA Net, Universo",1813.0,English Premier League
+TODAY,2027-01-01 07:30 AM EST,TV 1,,Millwall,Wolverhampton Wanderers,1637,1726,Paramount+,1592.5,English League Championship
+TODAY,2027-01-01 10:00 AM EST,Other Screen,,Norwich City,Lincoln City,1621,1610,Check listings,1604.5,English League Championship
+TODAY,2027-01-01 10:00 AM EST,Other Screen,,Derby County,Blackburn Rovers,1567,1576,Check listings,1562.5,English League Championship
+TODAY,2027-01-01 10:00 AM EST,Other Screen,,West Bromwich Albion,Stoke City,1594,1555,Check listings,1535.5,English League Championship
+TODAY,2027-01-01 10:00 AM EST,Other Screen,,Swansea City,Charlton Athletic,1608,1552,Check listings,1524.0,English League Championship
+TODAY,2027-01-01 10:00 AM EST,TV 1,,Birmingham City,Portsmouth,1622,1555,Paramount+,1521.5,English League Championship
+TODAY,2027-01-01 10:00 AM EST,Other Screen,,Southampton,Cardiff City,1705,1563,Check listings,1492.0,English League Championship
+TODAY,2027-01-01 10:00 AM EST,Other Screen,,Watford,Queens Park Rangers,1531,1613,Check listings,1490.0,English League Championship
+TODAY,2027-01-01 10:00 AM EST,TV 2,,Wrexham,Bolton Wanderers,1611,1529,Paramount+,1488.0,English League Championship
+TODAY,2027-01-01 10:00 AM EST,TV 3,,Bristol City,West Ham United,1584,1782,Paramount+,1485.0,English League Championship
+TODAY,2027-01-01 10:00 AM EST,Other Screen,,Middlesbrough,Preston North End,1651,1524,Paramount+,1460.5,English League Championship
+TODAY,2027-01-01 12:30 PM EST,Other Screen,,Burnley,Sheffield United,1647,1623,Check listings,1611.0,English League Championship
+TODAY,2027-01-01 03:00 PM EST,TV 1,,Leeds United,Everton,1814,1816,"USA Net, Universo",1813.0,English Premier League
+TOMORROW,2027-01-02 06:30 AM EST,TV 2,,Cagliari,Genoa,1671,1666,Paramount+,1663.5,Italian Serie A
+TOMORROW,2027-01-02 07:30 AM EST,TV 1,,Brighton & Hove Albion,Manchester United,1899,1862,"USA Net, Tele",1843.5,English Premier League
+TOMORROW,2027-01-02 08:00 AM EST,TV 3,,Rayo Vallecano,Atlético Madrid,1745,1916,"ESPN Deportes, ESPN+",1659.5,Spanish LALIGA
+TOMORROW,2027-01-02 08:00 AM EST,Other Screen,,Eibar,Real Sociedad II,1681,1587,Check listings,1540.0,Spanish LALIGA 2
+TOMORROW,2027-01-02 09:00 AM EST,TV 1 (Look-in),09:25 AM-10:00 AM (~35m),Fiorentina,Lazio,1715,1794,Paramount+,1675.5,Italian Serie A
+TOMORROW,2027-01-02 09:00 AM EST,TV 2 (Look-in),09:00 AM-10:00 AM (~60m),Torino,Venezia,1680,1651,Paramount+,1636.5,Italian Serie A
+TOMORROW,2027-01-02 10:00 AM EST,TV 1,,Brentford,Crystal Palace,1859,1818,Peacock,1797.5,English Premier League
+TOMORROW,2027-01-02 10:00 AM EST,TV 2,,Nottingham Forest,Fulham,1795,1801,Peacock,1792.0,English Premier League
+TOMORROW,2027-01-02 10:00 AM EST,Other Screen,,Sunderland,Hull City,1731,1636,Peacock,1588.5,English Premier League
+TOMORROW,2027-01-02 10:00 AM EST,Other Screen,,Liverpool,Coventry City,1940,1686,"USA Net, Tele",1559.0,English Premier League
+TOMORROW,2027-01-02 10:00 AM EST,Other Screen,,Arsenal,Ipswich Town,2049,1700,Peacock,1525.5,English Premier League
+TOMORROW,2027-01-02 10:15 AM EST,TV 3,,Levante,Valencia,1711,1742,"ESPN Deportes, ESPN+",1695.5,Spanish LALIGA
+TOMORROW,2027-01-02 10:15 AM EST,Other Screen,,Girona,CD Sabadell,1724,1578,ESPN+,1505.0,Spanish LALIGA 2
+TOMORROW,2027-01-02 11:00 AM EST,TV 1 (Look-in),11:55 AM-12:30 PM (~35m),Brest,Marseille,1678,1758,beIn Sports,1638.0,French Ligue 1
+TOMORROW,2027-01-02 12:00 PM EST,TV 2 (Look-in),12:00 PM-12:30 PM (~30m),AS Roma,Frosinone,1857,1678,Paramount+,1588.5,Italian Serie A
+TOMORROW,2027-01-02 12:30 PM EST,TV 1,,AFC Bournemouth,Aston Villa,1865,1906,"NBC, Peacock, Universo",1844.5,English Premier League
+TOMORROW,2027-01-02 12:30 PM EST,TV 2,,Real Sociedad,Osasuna,1791,1719,ESPN+,1683.0,Spanish LALIGA
+TOMORROW,2027-01-02 12:30 PM EST,Other Screen,,Real Valladolid,Burgos,1544,1655,Check listings,1488.5,Spanish LALIGA 2
+TOMORROW,2027-01-02 02:45 PM EST,Other Screen,,Monza,AC Milan,1636,1827,Paramount+,1540.5,Italian Serie A
+TOMORROW,2027-01-02 03:00 PM EST,TV 1,,Lorient,AJ Auxerre,1696,1645,beIN SPORTS,1619.5,French Ligue 1
+TOMORROW,2027-01-02 03:00 PM EST,TV 2,,Granada,Almería,1622,1682,ESPN+,1592.0,Spanish LALIGA 2
+TOMORROW,2027-01-02 03:00 PM EST,TV 3,,AS Monaco,Nice,1801,1660,beIn Sports,1589.5,French Ligue 1
+TOMORROW,2027-01-02 03:00 PM EST,Other Screen,,Toulouse,Angers,1684,1613,beIN SPORTS,1577.5,French Ligue 1
+TOMORROW,2027-01-02 03:00 PM EST,Other Screen,,Espanyol,Barcelona,1712,2031,"ESPN Deportes, ESPN+",1552.5,Spanish LALIGA
+TOMORROW,2027-01-02 03:00 PM EST,Other Screen,,Troyes,Stade Rennais,1612,1758,beIN SPORTS,1539.0,French Ligue 1
+TOMORROW,2027-01-02 03:30 PM EST,Other Screen,,Sporting CP,Santa Clara,1870,1568,DAZN,1417.0,Portuguese Primeira Liga

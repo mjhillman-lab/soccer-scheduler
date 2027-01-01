@@ -3,7 +3,7 @@
 ====================================================================================================================
 
 ####################################################################################################################
-###  TOMORROW'S MATCHES (Friday, January 01)
+###  TODAY'S MATCHES (Friday, January 01)
 ####################################################################################################################
 
 --- 2027-01-01 07:30 AM EST ---
@@ -26,3 +26,57 @@
 
 --- 2027-01-01 03:00 PM EST ---
   [TV 1                    ] [EPL]          Leeds United vs Everton                   (1814 vs 1816) Score: 1813.0 [USA Net, Universo]
+
+####################################################################################################################
+###  TOMORROW'S MATCHES (Saturday, January 02)
+####################################################################################################################
+
+--- 2027-01-02 06:30 AM EST ---
+  [TV 2                    ] [Serie A]      Cagliari vs Genoa                     (1671 vs 1666) Score: 1663.5 [Paramount+]
+
+--- 2027-01-02 07:30 AM EST ---
+  [TV 1                    ] [EPL]          Brighton & Hove Albion vs Manchester United         (1899 vs 1862) Score: 1843.5 [USA Net, Tele]
+
+--- 2027-01-02 08:00 AM EST ---
+  [TV 3                    ] [LaLiga]       Rayo Vallecano vs Atlético Madrid           (1745 vs 1916) Score: 1659.5 [ESPN Deportes, ESPN+]
+  [Other Screen            ] [LALIGA 2]     Eibar vs Real Sociedad II          (1681 vs 1587) Score: 1540.0 [Check listings]
+
+--- 2027-01-02 09:00 AM EST ---
+  [TV 1 (Look-in) [09:25 AM-10:00 AM (~35m)]] [Serie A]      Fiorentina vs Lazio                     (1715 vs 1794) Score: 1675.5 [Paramount+]
+  [TV 2 (Look-in) [09:00 AM-10:00 AM (~60m)]] [Serie A]      Torino vs Venezia                   (1680 vs 1651) Score: 1636.5 [Paramount+]
+
+--- 2027-01-02 10:00 AM EST ---
+  [TV 1                    ] [EPL]          Brentford vs Crystal Palace            (1859 vs 1818) Score: 1797.5 [Peacock]
+  [TV 2                    ] [EPL]          Nottingham Forest vs Fulham                    (1795 vs 1801) Score: 1792.0 [Peacock]
+  [Other Screen            ] [EPL]          Sunderland vs Hull City                 (1731 vs 1636) Score: 1588.5 [Peacock]
+  [Other Screen            ] [EPL]          Liverpool vs Coventry City             (1940 vs 1686) Score: 1559.0 [USA Net, Tele]
+  [Other Screen            ] [EPL]          Arsenal vs Ipswich Town              (2049 vs 1700) Score: 1525.5 [Peacock]
+
+--- 2027-01-02 10:15 AM EST ---
+  [TV 3                    ] [LaLiga]       Levante vs Valencia                  (1711 vs 1742) Score: 1695.5 [ESPN Deportes, ESPN+]
+  [Other Screen            ] [LALIGA 2]     Girona vs CD Sabadell               (1724 vs 1578) Score: 1505.0 [ESPN+]
+
+--- 2027-01-02 11:00 AM EST ---
+  [TV 1 (Look-in) [11:55 AM-12:30 PM (~35m)]] [Ligue 1]      Brest vs Marseille                 (1678 vs 1758) Score: 1638.0 [beIn Sports]
+
+--- 2027-01-02 12:00 PM EST ---
+  [TV 2 (Look-in) [12:00 PM-12:30 PM (~30m)]] [Serie A]      AS Roma vs Frosinone                 (1857 vs 1678) Score: 1588.5 [Paramount+]
+
+--- 2027-01-02 12:30 PM EST ---
+  [TV 1                    ] [EPL]          AFC Bournemouth vs Aston Villa               (1865 vs 1906) Score: 1844.5 [NBC, Peacock, Universo]
+  [TV 2                    ] [LaLiga]       Real Sociedad vs Osasuna                   (1791 vs 1719) Score: 1683.0 [ESPN+]
+  [Other Screen            ] [LALIGA 2]     Real Valladolid vs Burgos                    (1544 vs 1655) Score: 1488.5 [Check listings]
+
+--- 2027-01-02 02:45 PM EST ---
+  [Other Screen            ] [Serie A]      Monza vs AC Milan                  (1636 vs 1827) Score: 1540.5 [Paramount+]
+
+--- 2027-01-02 03:00 PM EST ---
+  [TV 1                    ] [Ligue 1]      Lorient vs AJ Auxerre                (1696 vs 1645) Score: 1619.5 [beIN SPORTS]
+  [TV 2                    ] [LALIGA 2]     Granada vs Almería                   (1622 vs 1682) Score: 1592.0 [ESPN+]
+  [TV 3                    ] [Ligue 1]      AS Monaco vs Nice                      (1801 vs 1660) Score: 1589.5 [beIn Sports]
+  [Other Screen            ] [Ligue 1]      Toulouse vs Angers                    (1684 vs 1613) Score: 1577.5 [beIN SPORTS]
+  [Other Screen            ] [LaLiga]       Espanyol vs Barcelona                 (1712 vs 2031) Score: 1552.5 [ESPN Deportes, ESPN+]
+  [Other Screen            ] [Ligue 1]      Troyes vs Stade Rennais             (1612 vs 1758) Score: 1539.0 [beIN SPORTS]
+
+--- 2027-01-02 03:30 PM EST ---
+  [Other Screen            ] [Liga Portugal] Sporting CP vs Santa Clara               (1870 vs 1568) Score: 1417.0 [DAZN]
